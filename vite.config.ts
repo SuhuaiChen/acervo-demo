@@ -8,7 +8,8 @@ const site = JSON.parse(readFileSync(new URL("./biblioteca.json", import.meta.ur
 const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 // Content-Security-Policy, added to the built pages only (the dev server needs inline scripts).
 // Scripts come only from the site; data only from the site and the sheet's web app (and, for
-// tests, this computer). The team page holds the key, so it gets the strictest list.
+// tests, this computer); the team page also asks BrasilAPI for a book's ISBN (nothing else is sent).
+// The team page holds the key, so it gets the strictest list.
 const csp = (equipe: boolean) =>
   [
     "default-src 'self'",
@@ -19,7 +20,7 @@ const csp = (equipe: boolean) =>
       ? "img-src 'self' data: blob: https://drive.google.com https://*.googleusercontent.com"
       : "img-src 'self' data: https:",
     // the stand-in sheet on this computer (npm run planilha:local) only in a test build: npm run build:teste
-    `connect-src 'self' https://script.google.com https://script.googleusercontent.com${process.env.ACERVO_TESTE_LOCAL ? " http://127.0.0.1:* http://localhost:*" : ""}`,
+    `connect-src 'self' https://script.google.com https://script.googleusercontent.com${equipe ? " https://brasilapi.com.br" : ""}${process.env.ACERVO_TESTE_LOCAL ? " http://127.0.0.1:* http://localhost:*" : ""}`,
     "manifest-src 'self'",
     "object-src 'none'",
     "base-uri 'none'",

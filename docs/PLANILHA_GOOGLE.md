@@ -3,7 +3,7 @@
 Com isto, o catálogo passa a morar numa planilha Google da biblioteca:
 
 ```
-ferramenta da equipe ──(enviar)──▶ planilha Google ──(leitura)──▶ site do acervo
+ferramenta da equipe ──(salvar)──▶ planilha Google ──(leitura)──▶ site do acervo
   (celular ou computador)            ▲                              só os campos públicos
                                      └── também dá para editar direto na planilha
 ```
@@ -11,7 +11,7 @@ ferramenta da equipe ──(enviar)──▶ planilha Google ──(leitura)─�
 Depois de configurado, o dia a dia é simples:
 
 - **Corrigir ou cadastrar um livro:** abra o link de acesso no celular, mexa no livro e toque em
-  **Enviar**. Ou edite direto na planilha, como sempre.
+  **Salvar**. Ou edite direto na planilha, como sempre.
 - **O site atualiza sozinho:** em até 1 minuto. Com pressa? Na planilha, menu
   **Biblioteca › Atualizar o site agora**.
 - **Conferir erros de digitação:** menu **Biblioteca › Conferir a planilha** mostra, linha por
@@ -119,16 +119,31 @@ ferramenta, faz o aparelho esquecer o acesso.
 
 Como funciona o trabalho:
 
-- O que a pessoa altera fica guardado no aparelho até ela tocar em **Enviar**. Se fechar antes,
-  nada se perde: está lá quando ela voltar.
-- **Enviar** grava as correções, a marcação "Conferido?" e os livros novos (no fim da aba Catálogo,
-  com a mesma formatação, a lista de setores e a fórmula da etiqueta). A COR é calculada pela CDD.
-  A CDD é gravada como texto, então 028.5 continua 028.5.
-- **Duas pessoas no mesmo livro:** se outra pessoa mudou o mesmo campo antes, aquele campo **não**
-  é gravado. A ferramenta mostra os dois valores e a pessoa escolhe qual fica. Se o livro da linha
-  mudou (foi retirado, ou alguém corrigiu o título), nada é gravado nele até a pessoa confirmar.
-- **Sem internet no meio do envio:** pode tocar em Enviar de novo. Um livro novo não é cadastrado
-  duas vezes.
+- A tela inicial tem só três coisas: **Cadastrar livro novo**, a busca e duas listas: **Para
+  conferir** (livros com nota de revisão ainda não conferidos, ou sem CDD) e **Todos**.
+- **Salvar** grava na hora, direto na planilha. Num livro "para conferir", o botão também marca
+  "Conferido?". Os livros novos entram no fim da aba Catálogo, com a mesma formatação, a lista de
+  setores e a fórmula da etiqueta. A COR é calculada pela CDD, que é gravada como texto (028.5
+  continua 028.5). É preciso internet para salvar; se sair da tela sem salvar, a ferramenta avisa.
+- **Cadastrar livro novo**, em três passos:
+  1. **O livro:** digite o ISBN (perto do código de barras) e toque em Buscar: o título e a editora,
+     às vezes o autor, vêm sozinhos. A busca usa a BrasilAPI (gratuita, sem conta) e envia só o
+     número do ISBN. Sem ISBN, digite título, autor (Sobrenome, Nome) e editora. Se o título já
+     está no acervo, a ferramenta oferece **É outro exemplar**, que copia a classificação e põe o
+     próximo exemplar (ex.2, ex.3…).
+  2. **Classificação:** a CDD vem da ficha catalográfica, no verso da folha de rosto. Pode copiar
+     como está ("B869.3", "813.54"): a ferramenta ajusta para até 3 decimais e mostra a cor. Sem
+     ficha, ela sugere a CDD dos outros livros do mesmo autor e as classes que a biblioteca mais
+     usa. Dá para seguir sem CDD: o livro fica em "Para conferir".
+  3. **Conferir e salvar:** a notação do autor vem pronta quando o autor já está no acervo (o mesmo
+     número Cutter, mais a letra do título). Se não está, a ferramenta abre a tabela Cutter na letra
+     certa (tabelacutter.com) e a pessoa digita só o número. O assunto vem sugerido pelos livros da
+     mesma classe. Antes de salvar, aparece a etiqueta como vai ficar (cor, CDD e notação).
+- **Duas pessoas no mesmo livro:** se outra pessoa mudou o mesmo campo enquanto você editava, nada
+  é gravado por cima sem perguntar: a ferramenta mostra os dois valores com dois botões, **Gravar o
+  meu** e **Ficar com o da planilha**. Se o livro foi retirado nesse meio-tempo, ela avisa.
+- **Sem internet no meio do salvamento:** pode tocar em Salvar de novo. Um livro novo não é
+  cadastrado duas vezes.
 - Sem planilha Google, a ferramenta também abre um arquivo .xlsx no computador, sem internet
   ("Trabalhar com um arquivo .xlsx"). Fotos e "Retirar do acervo" só funcionam com a planilha.
 
