@@ -1,0 +1,41 @@
+{
+  "name": "biblioteca-sonhe-acervo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "data": "python3 scripts/import_catalog.py",
+    "covers": "python3 scripts/prepare_covers.py",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/check_dist.mjs",
+    "build:teste": "tsc --noEmit && ACERVO_TESTE_LOCAL=1 vite build && ACERVO_TESTE_LOCAL=1 node scripts/check_dist.mjs",
+    "preview": "vite preview",
+    "test": "vitest run && python3 -m unittest discover -s tests",
+    "staff": "vite --open /revisao.html",
+    "build:staff": "tsc --noEmit && vite build --config vite.staff.config.ts",
+    "verify-export": "python3 scripts/verify_export.py",
+    "covers:find": "python3 scripts/find_covers.py",
+    "covers:demo": "python3 scripts/prepare_covers.py --demo",
+    "build:demo": "tsc --noEmit && vite build && ALLOW_DEMO_COVERS=1 node scripts/check_dist.mjs",
+    "covers:add": "python3 scripts/add_cover_candidates.py",
+    "covers:review": "python3 scripts/covers_contact_sheet.py",
+    "planilha:local": "node scripts/planilha_local.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/sofia-sans": "^5.3.1",
+    "@fontsource/bowlby-one-sc": "^5.3.1",
+    "fflate": "^0.8.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "5.9",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}

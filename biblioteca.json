@@ -1,0 +1,12 @@
+{
+  "nome": "Biblioteca Sonhe",
+  "complemento": "Acervo Digital",
+  "instituicao": "Instituto Sonhe",
+  "cidade": "São Paulo",
+  "frase": "doados ao Instituto Sonhe. Busque por título, autor ou assunto.",
+  "demonstracao": true,
+  "preliminar": true,
+  "aviso": "Esta demonstração mostra os livros de uma doação recente, não o acervo completo. A catalogação ainda é preliminar e não indica se o livro está na estante.",
+  "rodape": "Demonstração com os livros de uma doação ao Instituto Sonhe, em São Paulo. Catalogação preliminar, ainda não validada pela bibliotecária. Não indica disponibilidade para empréstimo.",
+  "nomeProvisorio": "“Biblioteca Sonhe, Acervo Digital” é um nome provisório usado nesta demonstração. Ele não representa a identidade visual oficial do Instituto Sonhe."
+}

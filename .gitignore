@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.DS_Store
+
+# Source workbooks and internal derived data stay local (see PROJECT.md / README)
+*.xlsx
+# …except the empty model a new library starts from (no books in it)
+!modelo/Catalogo_modelo.xlsx
+data/catalog_internal.json
+data/import_report.md
+covers_source/
+dist-staff/
+data/.cache/
+
+# Working files that stay on the computer of whoever prepares the covers (the repository can be public)
+data/covers_manifest.csv
+data/covers_report.md
+data/covers_review.html
+PROJECT.md
+.hallmark/
+scripts/__pycache__/
+__pycache__/
+.pytest_cache/
+# a saved copy of a web page used while researching covers (not part of the site)
+p.html

@@ -1,0 +1,2722 @@
+{
+ "R003": {
+  "src": "covers/R003.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "21 Lições para o Século 21",
+  "pagina": "https://www.companhiadasletras.com.br/livro/9788535930917/21-licoes-para-o-seculo-21"
+ },
+ "R004": {
+  "src": "https://covers.openlibrary.org/b/id/12372767-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "5 Segundos: o Jeito Stone de Servir o Cliente",
+  "pagina": "https://openlibrary.org/books/OL35669248M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12372767-L.jpg"
+ },
+ "R005": {
+  "src": "covers/R005.webp",
+  "w": 480,
+  "h": 654,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Arqueiro (grupo Sextante)",
+  "titulo": "A Cabana",
+  "pagina": "https://www.editoraarqueiro.com.br/livros/cabana-a/"
+ },
+ "R006": {
+  "src": "covers/R006.webp",
+  "w": 480,
+  "h": 718,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "A Culpa é das Estrelas",
+  "pagina": "https://intrinseca.com.br/livro/a-culpa-e-das-estrelas/"
+ },
+ "R007": {
+  "src": "covers/R007.webp",
+  "w": 480,
+  "h": 689,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "A Pirâmide Vermelha",
+  "pagina": "https://intrinseca.com.br/livro/a-piramide-vermelha/"
+ },
+ "R008": {
+  "src": "covers/R008.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Kitembo (Wayback)",
+  "titulo": "Antologia Afrofuturismo: o Futuro é Nosso (vol. 2)",
+  "pagina": "https://web.archive.org/web/20231204160703/https://www.editorakitembo.com.br/antologia-afrofuturismo-o-futuro-e-nosso-vol-2-frete-incluso"
+ },
+ "R009": {
+  "src": "covers/R009.webp",
+  "w": 480,
+  "h": 691,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Objetiva)",
+  "titulo": "As Cem Melhores Crônicas Brasileiras",
+  "pagina": "https://www.companhiadasletras.com.br/9788573028614-as-cem-melhores-cronicas-brasileiras/p"
+ },
+ "R010": {
+  "src": "covers/R010.webp",
+  "w": 200,
+  "h": 297,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Editorial Record",
+  "titulo": "Cidade do Fogo Celestial",
+  "pagina": "https://www.record.com.br/products/cidade-do-fogo-celestial-vol-6-os-instrumentos-mortais"
+ },
+ "R012": {
+  "src": "covers/R012.webp",
+  "w": 265,
+  "h": 387,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Dez Dias no Cortiço",
+  "pagina": "https://web.archive.org/web/20160413003512/http://www.aticascipione.com.br/produto/dez-dias-de-cortico-273"
+ },
+ "R013": {
+  "src": "covers/R013.webp",
+  "w": 480,
+  "h": 708,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: A Gota d'Água (vol. 3)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-3-a-gota-dagua"
+ },
+ "R014": {
+  "src": "https://covers.openlibrary.org/b/id/12377447-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Edgar Allan Poe: Medo Clássico (vol. 1)",
+  "pagina": "https://openlibrary.org/books/OL32532302M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12377447-L.jpg"
+ },
+ "R015": {
+  "src": "covers/R015.webp",
+  "w": 185,
+  "h": 272,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Era no Tempo do Rei",
+  "pagina": "https://web.archive.org/web/20180309101807/http://www.aticascipione.com.br:80/vitrine/descobrindo-os-classicos/atica/N-1i8moh5Z1lx6gi2"
+ },
+ "R016": {
+  "src": "covers/R016.webp",
+  "w": 329,
+  "h": 499,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Rocco",
+  "titulo": "Harry Potter e a Câmara Secreta",
+  "pagina": "https://rocco.com.br/produto/harry-potter-e-a-camara-secreta-2/"
+ },
+ "R017": {
+  "src": "covers/R017.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Rocco",
+  "titulo": "Harry Potter e a Pedra Filosofal",
+  "pagina": "https://rocco.com.br/produto/harry-potter-e-a-pedra-filosofal/"
+ },
+ "R019": {
+  "src": "covers/R019.webp",
+  "w": 258,
+  "h": 364,
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "O Apanhador no Campo de Centeio",
+  "pagina": "https://openlibrary.org/books/OL62298658M"
+ },
+ "R020": {
+  "src": "https://covers.openlibrary.org/b/id/12641942-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "O Caçador de Pipas",
+  "pagina": "https://openlibrary.org/books/OL37072898M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12641942-L.jpg"
+ },
+ "R021": {
+  "src": "covers/R021.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Arqueiro (grupo Sextante)",
+  "titulo": "O Guia do Mochileiro das Galáxias",
+  "pagina": "https://www.editoraarqueiro.com.br/series/guiadomochileiro/"
+ },
+ "R022": {
+  "src": "covers/R022.webp",
+  "w": 480,
+  "h": 736,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "O Homem de Giz",
+  "pagina": "https://intrinseca.com.br/livro/o-homem-de-giz/"
+ },
+ "R023": {
+  "src": "covers/R023.webp",
+  "w": 227,
+  "h": 349,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "O Mar de Monstros",
+  "pagina": "https://intrinseca.com.br/livro/o-mar-de-monstros-2/"
+ },
+ "R024": {
+  "src": "covers/R024.webp",
+  "w": 480,
+  "h": 567,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Edebê",
+  "titulo": "O Mistério em Pedralite",
+  "pagina": "https://www.edebe.com.br/literatura/o-mist%C3%A9rio-em-pedralite"
+ },
+ "R025": {
+  "src": "covers/R025.webp",
+  "w": 480,
+  "h": 631,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Edebê (Wayback)",
+  "titulo": "Os Enigmas de Gaudí",
+  "pagina": "https://web.archive.org/web/20220816044635/https://edebe.com.br/livros/os-enigmas-de-gaudi/"
+ },
+ "R026": {
+  "src": "https://covers.openlibrary.org/b/id/10835623-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Pequeno Manual Antirracista",
+  "pagina": "https://openlibrary.org/books/OL32178583M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10835623-L.jpg"
+ },
+ "R027": {
+  "src": "covers/R027.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Dublinense",
+  "titulo": "Ponto Cardeal + Prefácio (box)",
+  "pagina": "https://www.dublinense.com.br/livros/ponto-cardeal/"
+ },
+ "R028": {
+  "src": "covers/R028.webp",
+  "w": 196,
+  "h": 278,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Quem vai achar o tesouro de Van Gogh?",
+  "pagina": "https://web.archive.org/web/20160111131215/http://www.aticascipione.com.br:80/vitrine/olho-no-lance-museu-da-aventura/N-vr464d"
+ },
+ "R030": {
+  "src": "covers/R030.webp",
+  "w": 480,
+  "h": 686,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Rangers - Ordem dos Arqueiros: Ponte em Chamas (vol. 2)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=ponte+em+chamas&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R031": {
+  "src": "https://covers.openlibrary.org/b/id/10189218-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Rangers - Ordem dos Arqueiros: Ruínas de Gorlan (vol. 1)",
+  "pagina": "https://openlibrary.org/books/OL28260648M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10189218-L.jpg"
+ },
+ "R032": {
+  "src": "covers/R032.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Rangers - Ordem dos Arqueiros: Terra do Gelo (vol. 3)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=terra+do+gelo&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R034": {
+  "src": "covers/R034.webp",
+  "w": 261,
+  "h": 397,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Várias Histórias",
+  "pagina": "https://web.archive.org/web/20160413090624/http://aticascipione.com.br/produto/varias-historias-220"
+ },
+ "R035": {
+  "src": "covers/R035.webp",
+  "w": 480,
+  "h": 674,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Moderna",
+  "titulo": "A Droga da Obediência",
+  "pagina": "https://www.moderna.com.br/literatura/livro/a-droga-da-obediencia"
+ },
+ "R036": {
+  "src": "https://covers.openlibrary.org/b/id/2664651-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Iracema",
+  "pagina": "https://openlibrary.org/works/OL1525650W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/2664651-L.jpg"
+ },
+ "R037": {
+  "src": "https://covers.openlibrary.org/b/id/14824687-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Memórias de um sargento de Milícias",
+  "pagina": "https://openlibrary.org/books/OL5651452M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/14824687-L.jpg"
+ },
+ "R038": {
+  "src": "https://covers.openlibrary.org/b/id/10558903-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Dom Casmurro",
+  "pagina": "https://openlibrary.org/books/OL9157135M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10558903-L.jpg"
+ },
+ "R039": {
+  "src": "covers/R039.webp",
+  "w": 173,
+  "h": 263,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "A Droga do Amor",
+  "pagina": "https://openlibrary.org/books/OL35264205M"
+ },
+ "R040": {
+  "src": "covers/R040.webp",
+  "w": 480,
+  "h": 705,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Segurando Vela (vol. 7)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-7-segurando-vela"
+ },
+ "R041": {
+  "src": "covers/R041.webp",
+  "w": 480,
+  "h": 708,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Casa dos Horrores (vol. 6)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-6-casa-dos-horrores"
+ },
+ "R042": {
+  "src": "covers/R042.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: a Verdade Nua e Crua (vol. 5)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-5-a-verdade-nua-e-crua"
+ },
+ "R043": {
+  "src": "covers/R043.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana (vol. 1)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-1"
+ },
+ "R044": {
+  "src": "covers/R044.webp",
+  "w": 480,
+  "h": 688,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "Poemas Escolhidos de Gregório de Matos",
+  "pagina": "https://www.companhiadasletras.com.br/livro/9788535918588/poemas-escolhidos-de-gregorio-de-matos-selecao-e-prefacio-de-jose-miguel-wisnik"
+ },
+ "R045": {
+  "src": "covers/R045.webp",
+  "w": 480,
+  "h": 792,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Autêntica (Autêntica Business)",
+  "titulo": "Receita Previsível",
+  "pagina": "https://www.grupoautentica.com.br/produto/receita-previsivel-como-implementar-a-metodologia-revolucionaria-de-vendas-outbound-que-pode-triplicar-os-resultados-da-sua-empresa-2a-edicao-revisada-e-ampliada-1287"
+ },
+ "R046": {
+  "src": "https://covers.openlibrary.org/b/id/10376610-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Androides Sonham com Ovelhas Elétricas?",
+  "pagina": "https://openlibrary.org/books/OL29156990M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10376610-L.jpg"
+ },
+ "R047": {
+  "src": "https://covers.openlibrary.org/b/id/15096262-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "God of War",
+  "pagina": "https://openlibrary.org/books/OL59366173M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/15096262-L.jpg"
+ },
+ "R048": {
+  "src": "https://covers.openlibrary.org/b/id/19797-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Buracos",
+  "pagina": "https://openlibrary.org/works/OL116250W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/19797-L.jpg"
+ },
+ "R049": {
+  "src": "https://covers.openlibrary.org/b/id/13667351-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Frankenstein: uma História de Mary Shelley contada por Ruy Castro",
+  "pagina": "https://openlibrary.org/books/OL9162898M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/13667351-L.jpg"
+ },
+ "R050": {
+  "src": "covers/R050.webp",
+  "w": 480,
+  "h": 692,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "Nove Noites",
+  "pagina": "https://www.companhiadasletras.com.br/9788535908619-nove-noites/p"
+ },
+ "R051": {
+  "src": "covers/R051.webp",
+  "w": 200,
+  "h": 297,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Editorial Record",
+  "titulo": "Assassin's Creed: Renegado",
+  "pagina": "https://www.record.com.br/products/assassin-s-creed-renegado"
+ },
+ "R052": {
+  "src": "https://covers.openlibrary.org/b/id/14415681-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Batman: a Luva Negra",
+  "pagina": "https://openlibrary.org/works/OL15973308W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/14415681-L.jpg"
+ },
+ "R056": {
+  "src": "covers/R056.webp",
+  "w": 200,
+  "h": 300,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "HQ Maniacs Editora (Wayback)",
+  "titulo": "Os Mortos-Vivos - Volume 1: Dias Passados",
+  "pagina": "https://web.archive.org/web/20060716030537/http://www.hqmaniacs.com/osmortosvivos/0303.htm"
+ },
+ "R057": {
+  "src": "https://covers.openlibrary.org/b/id/12370134-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Volta ao Mundo em 80 Dias",
+  "pagina": "https://openlibrary.org/books/OL35664412M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12370134-L.jpg"
+ },
+ "R058": {
+  "src": "covers/R058.webp",
+  "w": 480,
+  "h": 702,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Jovem Nerd (Nerdbooks)",
+  "titulo": "Independência ou Mortos",
+  "pagina": "https://jovemnerd.com.br/noticias/hqs-e-livros/independencia-ou-mortos-a-primeira-graphic-novel-do-selo-nerdbooks"
+ },
+ "R059": {
+  "src": "covers/R059.webp",
+  "w": 318,
+  "h": 450,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Criativo (via Internet Archive)",
+  "titulo": "A Técnica do Desenho",
+  "pagina": "https://web.archive.org/web/20220626115436/http://editoracriativo.com.br/produtos/exibir/24/a-tecnica-do-desenho-jayme-cortez"
+ },
+ "R060": {
+  "src": "covers/R060.webp",
+  "w": 201,
+  "h": 281,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "LeYa (Wayback)",
+  "titulo": "A Guerra dos Tronos: Volume 1 (Graphic Novel)",
+  "pagina": "https://web.archive.org/web/20180213044133/http://leya.com.br:80/a-guerra-dos-tronos-graphic-novel-volume-1/"
+ },
+ "R062": {
+  "src": "covers/R062.webp",
+  "w": 480,
+  "h": 613,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Pallas Editora",
+  "titulo": "Olhos D'água",
+  "pagina": "https://pallaseditora.com.br/produto/olhos-d-agua/"
+ },
+ "R063": {
+  "src": "covers/R063.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "O Espírito da Floresta",
+  "pagina": "https://www.companhiadasletras.com.br/9786559214983-o-espirito-da-floresta/p"
+ },
+ "R064": {
+  "src": "https://covers.openlibrary.org/b/id/13351444-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Choujin X (vol. 1)",
+  "pagina": "https://openlibrary.org/books/OL38937751M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/13351444-L.jpg"
+ },
+ "R065": {
+  "src": "covers/R065.webp",
+  "w": 480,
+  "h": 480,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Elefante",
+  "titulo": "Cinema Vivido: Raça, Classe e Sexo nas Telas",
+  "pagina": "https://editoraelefante.com.br/produto/cinema-vivido/"
+ },
+ "R066": {
+  "src": "covers/R066.webp",
+  "w": 415,
+  "h": 342,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Brinque-Book (Wayback)",
+  "titulo": "Nunca, Jamais, em Tempo Algum",
+  "pagina": "https://web.archive.org/web/20140814042015/http://www.brinquebook.com.br/nunca-jamais-em-tempo-algum.html"
+ },
+ "R071": {
+  "src": "covers/R071.webp",
+  "w": 296,
+  "h": 397,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Geoatlas Básico",
+  "pagina": "https://web.archive.org/web/20151219123115/http://www.aticascipione.com.br:80/produto/geoatlas-basico-925"
+ },
+ "R073": {
+  "src": "https://covers.openlibrary.org/b/id/7902832-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Gente Hoy 2 (Libro del Alumno)",
+  "pagina": "https://openlibrary.org/books/OL26231931M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/7902832-L.jpg"
+ },
+ "R074": {
+  "src": "covers/R074.webp",
+  "w": 460,
+  "h": 622,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Moderna / Richmond (Santillana catalogue)",
+  "titulo": "Access 2 (Student's Book)",
+  "pagina": "https://www.santillanaespanol.com.br/catalogo/catalogo-detalhe-501.htm"
+ },
+ "R075": {
+  "src": "covers/R075.webp",
+  "w": 461,
+  "h": 625,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Moderna / Richmond (Santillana catalogue)",
+  "titulo": "Access 3 (Student's Book)",
+  "pagina": "https://www.santillanaespanol.com.br/catalogo/catalogo-detalhe-503.htm"
+ },
+ "R082": {
+  "src": "covers/R082.webp",
+  "w": 444,
+  "h": 599,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Melhoramentos",
+  "titulo": "O Menino da Lua",
+  "pagina": "https://editoramelhoramentos.com.br/livro/9788506005224"
+ },
+ "R083": {
+  "src": "covers/R083.webp",
+  "w": 480,
+  "h": 632,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "Quem é Quem",
+  "pagina": "https://www.companhiadasletras.com.br/9788574061467-quem-e-quem/p"
+ },
+ "R084": {
+  "src": "covers/R084.webp",
+  "w": 480,
+  "h": 735,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Universo dos Livros",
+  "titulo": "Segredos para Convencer Qualquer Um de Qualquer Coisa",
+  "pagina": "https://universodoslivros.com.br/?s=convencer"
+ },
+ "R085": {
+  "src": "covers/R085.webp",
+  "w": 156,
+  "h": 211,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Novatec",
+  "titulo": "Introdução à Programação com Python: Algoritmos e Lógica de Programação para Iniciantes",
+  "pagina": "https://novatec.com.br/livros/introducao-python-4ed/"
+ },
+ "R086": {
+  "src": "covers/R086.webp",
+  "w": 480,
+  "h": 616,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Salamandra (Moderna Literatura)",
+  "titulo": "O Coelhinho que não era de Páscoa",
+  "pagina": "https://www.moderna.com.br/literatura/livro/o-coelhinho-que-nao-era-de-pascoa-1"
+ },
+ "R089": {
+  "src": "covers/R089.webp",
+  "w": 480,
+  "h": 392,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Salamandra (Moderna Literatura)",
+  "titulo": "Um Gato Chamado Gatinho",
+  "pagina": "https://www.moderna.com.br/literatura/livro/um-gato-chamado-gatinho-1"
+ },
+ "R090": {
+  "src": "https://covers.openlibrary.org/b/id/10864208-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Amoras",
+  "pagina": "https://openlibrary.org/books/OL32222311M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10864208-L.jpg"
+ },
+ "R091": {
+  "src": "covers/R091.webp",
+  "w": 480,
+  "h": 639,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Cortez Editora",
+  "titulo": "Príncipes em Marcha!",
+  "pagina": "https://www.cortezeditora.com.br/literatura-infantil/principes-em-marcha!-1786/p"
+ },
+ "R092": {
+  "src": "covers/R092.webp",
+  "w": 288,
+  "h": 384,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Suinara",
+  "titulo": "O Caso Enrolado do Menino Calado",
+  "pagina": "https://editorasuinara.com.br/?s=enrolado"
+ },
+ "R093": {
+  "src": "covers/R093.webp",
+  "w": 204,
+  "h": 212,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Pollyanna (adaptação)",
+  "pagina": "https://web.archive.org/web/20180818132903/http://www.aticascipione.com.br:80/vitrine/literatura/o-tesouro-dos-classicos/N-tz6l7mZ1cpsjwd"
+ },
+ "R094": {
+  "src": "covers/R094.webp",
+  "w": 480,
+  "h": 537,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Salamandra (Moderna)",
+  "titulo": "As Cartas de Ronroroso: Minha Bruxa que Não Quer Ser Bruxa",
+  "pagina": "https://www.moderna.com.br/literatura/livro/as-cartas-de-ronroroso"
+ },
+ "R095": {
+  "src": "https://covers.openlibrary.org/b/id/12449545-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Morte Súbita",
+  "pagina": "https://openlibrary.org/books/OL35714619M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12449545-L.jpg"
+ },
+ "R096": {
+  "src": "covers/R096.webp",
+  "w": 388,
+  "h": 520,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ciranda Cultural",
+  "titulo": "Hogwarts: Livro de Colorir Oficial",
+  "pagina": "https://www.cirandacultural.com.br/produto/harry-potter-casas-de-hogwart-76007"
+ },
+ "R097": {
+  "src": "covers/R097.webp",
+  "w": 443,
+  "h": 613,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Paralela (Companhia das Letras) via Wayback",
+  "titulo": "A Menina que Fazia Nevar",
+  "pagina": "https://web.archive.org/web/20150407000304/http://www.editoraparalela.com.br/titulos.php"
+ },
+ "R098": {
+  "src": "covers/R098.webp",
+  "w": 480,
+  "h": 640,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Lote 42",
+  "titulo": "Todas as Bicicletas que Eu Tive",
+  "pagina": "https://lote42.com.br/project/todas-as-bicicletas-que-eu-tive/"
+ },
+ "R100": {
+  "src": "https://covers.openlibrary.org/b/id/6293352-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Finnikin, o Guerreiro",
+  "pagina": "https://openlibrary.org/works/OL4031815W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/6293352-L.jpg"
+ },
+ "R101": {
+  "src": "covers/R101.webp",
+  "w": 480,
+  "h": 730,
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Editora Sextante (backup.sextante.com.br)",
+  "titulo": "O Turista Interior",
+  "pagina": "https://backup.sextante.com.br/livros/o-turista-interior/"
+ },
+ "R103": {
+  "src": "covers/R103.webp",
+  "w": 480,
+  "h": 512,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Panini",
+  "titulo": "As Tiras Clássicas da Turma da Mônica (vol. 4)",
+  "pagina": "https://panini.com.br/tiras-classicas-da-turma-da-monica-vol-4"
+ },
+ "R104": {
+  "src": "covers/R104.webp",
+  "w": 480,
+  "h": 414,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Happy Books",
+  "titulo": "Escute e Sinta: Animais de Estimação",
+  "pagina": "https://www.happybooks.com.br/api/catalog_system/pub/products/search?fq=alternateIds_Ean:9786555077490"
+ },
+ "R105": {
+  "src": "covers/R105.webp",
+  "w": 480,
+  "h": 723,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Livraria Vozes (Editora Vozes)",
+  "titulo": "Não Espere pelo Epitáfio: Provocações Filosóficas",
+  "pagina": "https://www.livrariavozes.com.br/api/catalog_system/pub/products/search/naoesperepeloepitafio-8532632220/p"
+ },
+ "R106": {
+  "src": "covers/R106.webp",
+  "w": 480,
+  "h": 674,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Gente",
+  "titulo": "Produtividade para quem quer tempo: aprenda a produzir mais sem ter que trabalhar mais",
+  "pagina": "https://www.editoragente.com.br/api/catalog_system/pub/products/search?fq=alternateIds_Ean:9788545200970"
+ },
+ "R107": {
+  "src": "covers/R107.webp",
+  "w": 480,
+  "h": 726,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Editorial Record (Wayback)",
+  "titulo": "Antifrágil: coisas que se beneficiam com o caos",
+  "pagina": "https://web.archive.org/web/20191114134448/https://www.record.com.br/produto/antifragil/"
+ },
+ "R108": {
+  "src": "covers/R108.webp",
+  "w": 393,
+  "h": 560,
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Moderna",
+  "titulo": "Dom Quixote de Miguel de Cervantes (adaptação)",
+  "pagina": "https://www.moderna.com.br/literatura/livro/dom-quixote-1"
+ },
+ "R109": {
+  "src": "covers/R109.webp",
+  "w": 200,
+  "h": 310,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Record (Civilização Brasileira)",
+  "titulo": "A Voz do Escritor",
+  "pagina": "https://www.record.com.br/products/a-voz-do-escritor"
+ },
+ "R110": {
+  "src": "covers/R110.webp",
+  "w": 261,
+  "h": 397,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Dom Casmurro",
+  "pagina": "https://web.archive.org/web/20160413073053/http://aticascipione.com.br/produto/dom-casmurro-200"
+ },
+ "R111": {
+  "src": "covers/R111.webp",
+  "w": 395,
+  "h": 536,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Moderna (Wayback)",
+  "titulo": "Brás, Bexiga e Barra Funda e Outros Contos",
+  "pagina": "https://web.archive.org/web/20220522100053/https://www.moderna.com.br/literatura/livro/bras-bexiga-e-barra-funda-e-outros-contos-1"
+ },
+ "R112": {
+  "src": "https://covers.openlibrary.org/b/id/10232488-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Tudo por Billy",
+  "pagina": "https://openlibrary.org/works/OL134603W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10232488-L.jpg"
+ },
+ "R114": {
+  "src": "covers/R114.webp",
+  "w": 480,
+  "h": 737,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Penguin-Companhia)",
+  "titulo": "Sobre a Brevidade da Vida",
+  "pagina": "https://www.companhiadasletras.com.br/9788582850503-sobre-a-brevidade-da-vida---sobre-a-firmeza-do-sabio-657/p"
+ },
+ "R115": {
+  "src": "covers/R115.webp",
+  "w": 334,
+  "h": 500,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Rocco",
+  "titulo": "Harry Potter e o Cálice de Fogo (vol. 4)",
+  "pagina": "https://rocco.com.br/produto/harry-potter-e-o-calice-de-fogo/"
+ },
+ "R116": {
+  "src": "covers/R116.webp",
+  "w": 480,
+  "h": 689,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "Homo Deus: uma Breve História do Amanhã",
+  "pagina": "https://www.companhiadasletras.com.br/livro/9788535928198/homo-deus"
+ },
+ "R118": {
+  "src": "covers/R118.webp",
+  "w": 200,
+  "h": 288,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Arqueiro (grupo Sextante)",
+  "titulo": "Anjos e Demônios: a primeira aventura de Robert Langdon",
+  "pagina": "https://www.editoraarqueiro.com.br/livros/anjos-e-demonios"
+ },
+ "R119": {
+  "src": "covers/R119.webp",
+  "w": 185,
+  "h": 265,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "A Menina que Roubava Livros",
+  "pagina": "https://loja.intrinseca.com.br/a-menina-que-roubava-livros/"
+ },
+ "R120": {
+  "src": "covers/R120.webp",
+  "w": 480,
+  "h": 614,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Madrepérola",
+  "titulo": "A diferença entre o remédio e o veneno é a dose",
+  "pagina": "https://www.editoramadreperola.com/livro/adiferenca"
+ },
+ "R121": {
+  "src": "covers/R121.webp",
+  "w": 211,
+  "h": 338,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Globo Livros (Biblioteca Azul)",
+  "titulo": "Admirável Mundo Novo",
+  "pagina": "https://globolivros.globo.com/api/book/cm3dnr33201a1kfrx3e03zrho"
+ },
+ "R122": {
+  "src": "covers/R122.webp",
+  "w": 200,
+  "h": 310,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Editorial Record",
+  "titulo": "Crônica de uma Morte Anunciada",
+  "pagina": "https://www.record.com.br/products/cronica-de-uma-morte-anunciada"
+ },
+ "R123": {
+  "src": "covers/R123.webp",
+  "w": 205,
+  "h": 289,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Lura Editorial",
+  "titulo": "Caiu Poesia no meu Café",
+  "pagina": "https://www.luraeditorial.com.br/pt-br/autores/kermerson-dias/"
+ },
+ "R124": {
+  "src": "https://covers.openlibrary.org/b/id/12370114-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Pense como um artista... e tenha uma vida mais criativa e produtiva",
+  "pagina": "https://openlibrary.org/books/OL35664392M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12370114-L.jpg"
+ },
+ "R125": {
+  "src": "covers/R125.webp",
+  "w": 480,
+  "h": 690,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Contexto",
+  "titulo": "Guia de Escrita: como conceber um texto com clareza, precisão e elegância",
+  "pagina": "https://www.editoracontexto.com.br/guia-de-escrita-como-conceber-um-texto-com-clareza-precisao-e-elegancia/p"
+ },
+ "R126": {
+  "src": "covers/R126.webp",
+  "w": 480,
+  "h": 687,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "O Lar da Srta. Peregrine para Crianças Peculiares (vol. 1)",
+  "pagina": "https://loja.intrinseca.com.br/o-lar-da-srta-peregrine-para-criancas-peculiares/"
+ },
+ "R127": {
+  "src": "covers/R127.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "Às Urnas, Cidadãos!: Crônicas 2012-2016",
+  "pagina": "https://intrinseca.com.br/livro/as-urnas-cidadaos/"
+ },
+ "R128": {
+  "src": "https://covers.openlibrary.org/b/id/12370542-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "A lógica do Cisne Negro: o Impacto do Altamente Improvável",
+  "pagina": "https://openlibrary.org/books/OL35664934M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12370542-L.jpg"
+ },
+ "R129": {
+  "src": "covers/R129.webp",
+  "w": 480,
+  "h": 690,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "L&PM Editores",
+  "titulo": "Sapiens: Uma Breve História da Humanidade",
+  "pagina": "https://www.lpm.com.br/livro/544407/sapiens%20%20uma%20breve%20historia%20da%20humanidade"
+ },
+ "R130": {
+  "src": "covers/R130.webp",
+  "w": 198,
+  "h": 272,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "LeYa (Wayback)",
+  "titulo": "Assombro: um Romance de Histórias",
+  "pagina": "https://web.archive.org/web/20180213050739/http://leya.com.br:80/assombro/"
+ },
+ "R131": {
+  "src": "covers/R131.webp",
+  "w": 480,
+  "h": 721,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "WMF Martins Fontes",
+  "titulo": "Oficina de Escritores: um Manual para a Arte da Ficção",
+  "pagina": "https://www.wmfmartinsfontes.com.br/produto/oficina-de-escritores-381"
+ },
+ "R132": {
+  "src": "covers/R132.webp",
+  "w": 480,
+  "h": 602,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "HSM (Wayback)",
+  "titulo": "Jogar para Vencer: como a estratégia realmente funciona",
+  "pagina": "https://web.archive.org/web/20141028150259/http://blog.hsm.com.br/produto-livro/jogar-para-vencer/"
+ },
+ "R133": {
+  "src": "covers/R133.webp",
+  "w": 480,
+  "h": 552,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Sextante (Wayback Machine)",
+  "titulo": "O Caminho do Artista: desperte seu potencial criativo e rompa seus bloqueios",
+  "pagina": "https://web.archive.org/web/20190823013154/https://sextante.com.br/livros/o-caminho-do-artista/"
+ },
+ "R134": {
+  "src": "covers/R134.webp",
+  "w": 480,
+  "h": 743,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Alfaguara/Objetiva)",
+  "titulo": "Baú de Espantos",
+  "pagina": "https://www.companhiadasletras.com.br/9788579623073-bau-de-espantos-6957/p"
+ },
+ "R138": {
+  "src": "covers/R138.webp",
+  "w": 480,
+  "h": 625,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Sextante (backup.sextante.com.br)",
+  "titulo": "Descubra seus Pontos Fortes",
+  "pagina": "https://backup.sextante.com.br/livros/descubra-seus-pontos-fortes/"
+ },
+ "R139": {
+  "src": "https://covers.openlibrary.org/b/id/12455044-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Trinta e Poucos: Crônicas",
+  "pagina": "https://openlibrary.org/books/OL35719327M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12455044-L.jpg"
+ },
+ "R140": {
+  "src": "https://covers.openlibrary.org/b/id/12180377-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "As Semanas Mágicas",
+  "pagina": "https://openlibrary.org/works/OL19721525W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12180377-L.jpg"
+ },
+ "R141": {
+  "src": "https://covers.openlibrary.org/b/id/12370504-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Este Livro não vai te deixar rico",
+  "pagina": "https://openlibrary.org/books/OL35664895M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12370504-L.jpg"
+ },
+ "R142": {
+  "src": "covers/R142.webp",
+  "w": 480,
+  "h": 738,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Penguin-Companhia)",
+  "titulo": "Sobre a ira, sobre a tranquilidade da alma",
+  "pagina": "https://www.companhiadasletras.com.br/9788582850060-sobre-a-ira---sobre-a-tranquilidade-da-alma-2310/p"
+ },
+ "R143": {
+  "src": "covers/R143.webp",
+  "w": 480,
+  "h": 752,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "A Sutil Arte de Ligar o F*oda-se",
+  "pagina": "https://loja.intrinseca.com.br/a-sutil-arte-de-ligar-o-f-da-se-uma-estrategia-inusitada-para-uma-vida-melhor/"
+ },
+ "R144": {
+  "src": "covers/R144.webp",
+  "w": 317,
+  "h": 499,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "nVersos Editora",
+  "titulo": "O Bebê Montessori",
+  "pagina": "https://nversos.com.br/produtos/o-bebe-montessori1/"
+ },
+ "R145": {
+  "src": "covers/R145.webp",
+  "w": 200,
+  "h": 290,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Record",
+  "titulo": "Filosofia Prática: Ética, Vida Cotidiana, Vida Virtual",
+  "pagina": "https://www.record.com.br/products/filosofia-pratica-etica-vida-cotidiana-vida-virtual"
+ },
+ "R146": {
+  "src": "covers/R146.webp",
+  "w": 348,
+  "h": 500,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Rocco",
+  "titulo": "As Palavras",
+  "pagina": "https://rocco.com.br/produto/as-palavras/"
+ },
+ "R147": {
+  "src": "covers/R147.webp",
+  "w": 201,
+  "h": 281,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "LeYa (Wayback)",
+  "titulo": "Condenada (vol. 1)",
+  "pagina": "https://web.archive.org/web/20180213044203/http://leya.com.br:80/condenada-2a-edicao/"
+ },
+ "R148": {
+  "src": "https://covers.openlibrary.org/b/id/390814-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Execução: a disciplina para atingir resultados",
+  "pagina": "https://openlibrary.org/works/OL15067236W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/390814-L.jpg"
+ },
+ "R150": {
+  "src": "covers/R150.webp",
+  "w": 270,
+  "h": 426,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Martin Claret (Wayback)",
+  "titulo": "Til",
+  "pagina": "https://web.archive.org/web/20240909192909/https://www.martinclaret.com.br/autores/jose-de-alencar/"
+ },
+ "R151": {
+  "src": "covers/R151.webp",
+  "w": 200,
+  "h": 320,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Martin Claret",
+  "titulo": "O Cortiço",
+  "pagina": "https://www.martinclaret.com.br/produtos/o-cortico/"
+ },
+ "R152": {
+  "src": "covers/R152.webp",
+  "w": 172,
+  "h": 280,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Martin Claret",
+  "titulo": "A Cidade e as Serras",
+  "pagina": "https://www.martinclaret.com.br/produtos/a-cidade-e-as-serras/"
+ },
+ "R153": {
+  "src": "https://covers.openlibrary.org/b/id/14824687-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Memórias de um sargento de Milícias",
+  "pagina": "https://openlibrary.org/books/OL5651452M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/14824687-L.jpg"
+ },
+ "R154": {
+  "src": "covers/R154.webp",
+  "w": 230,
+  "h": 278,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Globo Livros",
+  "titulo": "O Livro da Política",
+  "pagina": "https://globolivros.globo.com/api/book?isHome=false&active=true&search=livro%20da%20pol%C3%ADtica"
+ },
+ "R155": {
+  "src": "https://covers.openlibrary.org/b/id/13836860-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Droga de Americana",
+  "pagina": "https://openlibrary.org/books/OL37823165M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/13836860-L.jpg"
+ },
+ "R156": {
+  "src": "covers/R156.webp",
+  "w": 480,
+  "h": 689,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "A Pirâmide Vermelha",
+  "pagina": "https://loja.intrinseca.com.br/a-piramide-vermelha/"
+ },
+ "R157": {
+  "src": "covers/R157.webp",
+  "w": 480,
+  "h": 838,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ateliê Editorial (Wayback)",
+  "titulo": "Quincas Borba",
+  "pagina": "https://web.archive.org/web/20261128095332/https://atelie.com.br/produto/quincas-borba/"
+ },
+ "R158": {
+  "src": "covers/R158.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Antofágica",
+  "titulo": "Eu Morreria por ti & Outras Histórias",
+  "pagina": "https://www.antofagica.com.br/produto/eu-morreria-por-ti/"
+ },
+ "R159": {
+  "src": "covers/R159.webp",
+  "w": 300,
+  "h": 440,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Martin Claret (Wayback)",
+  "titulo": "Viagens na Minha Terra",
+  "pagina": "https://web.archive.org/web/20240917201935/https://www.martinclaret.com.br/autores/almeida-garrett/"
+ },
+ "R161": {
+  "src": "covers/R161.webp",
+  "w": 213,
+  "h": 235,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "As Crônicas dos Kane: Guia de Sobrevivência",
+  "pagina": "https://intrinseca.com.br/livro/as-cronicas-dos-kane-guia-de-sobrevivencia/"
+ },
+ "R162": {
+  "src": "https://covers.openlibrary.org/b/id/12372566-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Estranherismo",
+  "pagina": "https://openlibrary.org/books/OL35669049M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12372566-L.jpg"
+ },
+ "R163": {
+  "src": "covers/R163.webp",
+  "w": 218,
+  "h": 314,
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "International Development: Illusions and Realities",
+  "pagina": "https://openlibrary.org/books/OL27510010M"
+ },
+ "R167": {
+  "src": "covers/R167.webp",
+  "w": 480,
+  "h": 791,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ateliê Editorial (Wayback)",
+  "titulo": "A Relíquia",
+  "pagina": "https://web.archive.org/web/20190204210930/https://www.atelie.com.br/livro/reliquia/"
+ },
+ "R168": {
+  "src": "covers/R168.webp",
+  "w": 200,
+  "h": 282,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Martin Claret",
+  "titulo": "Poemas Completos de Alberto Caeiro",
+  "pagina": "https://www.martinclaret.com.br/produtos/poemas-completos-de-alberto-caeiro-1o1hx/"
+ },
+ "R170": {
+  "src": "https://covers.openlibrary.org/b/id/9486827-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Relato de un náufrago",
+  "pagina": "https://openlibrary.org/works/OL274550W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/9486827-L.jpg"
+ },
+ "R171": {
+  "src": "https://covers.openlibrary.org/b/id/7556588-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "The Great Fire of London",
+  "pagina": "https://openlibrary.org/books/OL26010044M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/7556588-L.jpg"
+ },
+ "R172": {
+  "src": "https://covers.openlibrary.org/b/id/12315503-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Bookworms Club Silver: Stories for Reading Circles",
+  "pagina": "https://openlibrary.org/works/OL9329714W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12315503-L.jpg"
+ },
+ "R173": {
+  "src": "covers/R173.webp",
+  "w": 474,
+  "h": 777,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Seguinte)",
+  "titulo": "Histórias de Mistério",
+  "pagina": "https://www.companhiadasletras.com.br/livro/9788535918816/historias-de-misterio"
+ },
+ "R174": {
+  "src": "https://covers.openlibrary.org/b/id/12369790-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Duelo",
+  "pagina": "https://openlibrary.org/books/OL35664066M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12369790-L.jpg"
+ },
+ "R176": {
+  "src": "covers/R176.webp",
+  "w": 480,
+  "h": 820,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "L&PM Editores",
+  "titulo": "Garfield em Grande Forma (vol. 1)",
+  "pagina": "https://www.lpm.com.br/livro/938482/garfield%201%20%E2%80%93%20em%20grande%20forma"
+ },
+ "R177": {
+  "src": "covers/R177.webp",
+  "w": 331,
+  "h": 499,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Rocco",
+  "titulo": "Harry Potter e o Prisioneiro de Azkaban (vol. 2)",
+  "pagina": "https://rocco.com.br/produto/harry-potter-e-o-prisioneiro-de-azkaban/"
+ },
+ "R178": {
+  "src": "covers/R178.webp",
+  "w": 210,
+  "h": 300,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora DCL (via Wayback)",
+  "titulo": "365 Histórias para Dormir: Princesas e Fadas",
+  "pagina": "https://web.archive.org/web/20180904050231/https://editoradcl.com.br/livro/365-historias-para-dormir-princesas-e-fadas/"
+ },
+ "R179": {
+  "src": "covers/R179.webp",
+  "w": 480,
+  "h": 690,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Objetiva)",
+  "titulo": "Pensamento Eficaz",
+  "pagina": "https://www.companhiadasletras.com.br/9788539008124-pensamento-eficaz/p"
+ },
+ "R180": {
+  "src": "covers/R180.webp",
+  "w": 480,
+  "h": 716,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Seguinte)",
+  "titulo": "A Bailarina Fantasma",
+  "pagina": "https://www.companhiadasletras.com.br/livro/9788565765862/a-bailarina-fantasma"
+ },
+ "R184": {
+  "src": "covers/R184.webp",
+  "w": 480,
+  "h": 684,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "TAG Livros (livraria oficial)",
+  "titulo": "Contos de Humor da América Latina",
+  "pagina": "https://livraria.taglivros.com/products/mimo-livro-contos-de-humor-da-america-latina"
+ },
+ "R185": {
+  "src": "covers/R185.webp",
+  "w": 480,
+  "h": 785,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Moderna Literatura",
+  "titulo": "Anjo da Morte",
+  "pagina": "https://www.moderna.com.br/literatura/livro/anjo-da-morte"
+ },
+ "R186": {
+  "src": "covers/R186.webp",
+  "w": 480,
+  "h": 696,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Rocco",
+  "titulo": "Harry Potter e a Criança Amaldiçoada: Parte 1 e 2",
+  "pagina": "https://rocco.com.br/produto/harry-potter-e-a-crianca-amaldicoada/"
+ },
+ "R187": {
+  "src": "covers/R187.webp",
+  "w": 480,
+  "h": 690,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "A Sombra da Serpente (vol. 3)",
+  "pagina": "https://loja.intrinseca.com.br/a-sombra-da-serpente/"
+ },
+ "R188": {
+  "src": "covers/R188.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora da Unicamp",
+  "titulo": "Por uma Arquitetura dos Espaços Abertos: A reabilitação do campus da Unicamp no século XXI",
+  "pagina": "https://loja.editoraunicamp.com.br/Categoria/por-uma-arquitetura-dos-espacos-abertos-427/p"
+ },
+ "R189": {
+  "src": "https://covers.openlibrary.org/b/id/10436889-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Recordes do Futebol Mundial 2014",
+  "pagina": "https://openlibrary.org/works/OL22072745W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10436889-L.jpg"
+ },
+ "R190": {
+  "src": "https://covers.openlibrary.org/b/id/10873146-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Depois dos Quinze: Quando Tudo Começou a Mudar",
+  "pagina": "https://openlibrary.org/books/OL32241247M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10873146-L.jpg"
+ },
+ "R191": {
+  "src": "covers/R191.webp",
+  "w": 480,
+  "h": 681,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "De repente, nas profundezas do bosque",
+  "pagina": "https://www.companhiadasletras.com.br/livro/9788535909968/de-repente-nas-profundezas-do-bosque"
+ },
+ "R192": {
+  "src": "covers/R192.webp",
+  "w": 480,
+  "h": 718,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Paralela)",
+  "titulo": "Querido Edward + livreto (box)",
+  "pagina": "https://www.companhiadasletras.com.br/9788584391912-querido-edward/p"
+ },
+ "R193": {
+  "src": "covers/R193.webp",
+  "w": 288,
+  "h": 438,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "TAG Livros",
+  "titulo": "Escritores & amantes + livreto (box)",
+  "pagina": "https://taglivros.com/kits-passados/tramas/escritores-e-amantes/"
+ },
+ "R194": {
+  "src": "covers/R194.webp",
+  "w": 181,
+  "h": 285,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Record (José Olympio)",
+  "titulo": "Uma casa na areia",
+  "pagina": "https://www.record.com.br/products/uma-casa-na-areia"
+ },
+ "R195": {
+  "src": "https://covers.openlibrary.org/b/id/12370243-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Só você pode curar seu coração quebrado",
+  "pagina": "https://openlibrary.org/books/OL35664521M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12370243-L.jpg"
+ },
+ "R196": {
+  "src": "covers/R196.webp",
+  "w": 200,
+  "h": 290,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Record",
+  "titulo": "Quando os Pássaros Voam para o Sul + livreto (box)",
+  "pagina": "https://www.record.com.br/products/quando-os-passaros-voam-para-o-sul"
+ },
+ "R197": {
+  "src": "covers/R197.webp",
+  "w": 438,
+  "h": 614,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "TAG Livros",
+  "titulo": "Loucos por Livros + livreto (box)",
+  "pagina": "https://taglivros.com/kits-passados/tramas/loucos-por-livros/"
+ },
+ "R198": {
+  "src": "covers/R198.webp",
+  "w": 309,
+  "h": 470,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "TAG Livros",
+  "titulo": "Eu não sei quem você é",
+  "pagina": "https://taglivros.com/kits-passados/tramas/eu-nao-sei-quem-voce-e/"
+ },
+ "R200": {
+  "src": "covers/R200.webp",
+  "w": 480,
+  "h": 696,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Rocco",
+  "titulo": "Harry Potter e a Criança Amaldiçoada: Parte 1 e 2",
+  "pagina": "https://rocco.com.br/produto/harry-potter-e-a-crianca-amaldicoada/"
+ },
+ "R202": {
+  "src": "covers/R202.webp",
+  "w": 156,
+  "h": 224,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Pulo do Gato",
+  "titulo": "A Rainha das Rãs: Não Pode Molhar os Pés",
+  "pagina": "https://www.editorapulodogato.com.br/livro.php?id=46"
+ },
+ "R203": {
+  "src": "covers/R203.webp",
+  "w": 480,
+  "h": 727,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora JBC",
+  "titulo": "O Tempo com Você #3",
+  "pagina": "https://editorajbc.com.br/mangas/colecao/o-tempo-com-voce/vol/o-tempo-com-voce-03/"
+ },
+ "R204": {
+  "src": "https://covers.openlibrary.org/b/id/7480905-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Famílias Malucas: Minha Mãe é uma Pirata",
+  "pagina": "https://openlibrary.org/works/OL17389004W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/7480905-L.jpg"
+ },
+ "R205": {
+  "src": "covers/R205.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Caindo na Estrada (vol. 9)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-9-caindo-na-estrada"
+ },
+ "R206": {
+  "src": "covers/R206.webp",
+  "w": 480,
+  "h": 711,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Bons Tempos (vol. 10)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-10-bons-tempos"
+ },
+ "R207": {
+  "src": "covers/R207.webp",
+  "w": 480,
+  "h": 708,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Rodrick é o Cara (vol. 2)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-2-rodrick-e-o-cara"
+ },
+ "R208": {
+  "src": "covers/R208.webp",
+  "w": 480,
+  "h": 708,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: a Gota D'água (vol. 3)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-3-a-gota-dagua"
+ },
+ "R209": {
+  "src": "covers/R209.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Dias de Cão (vol. 4)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-4-dias-de-cao"
+ },
+ "R210": {
+  "src": "covers/R210.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: a Verdade Nua e Crua (vol. 5)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-5-a-verdade-nua-e-crua"
+ },
+ "R211": {
+  "src": "covers/R211.webp",
+  "w": 480,
+  "h": 705,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Segurando Vela (vol. 7)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-7-segurando-vela"
+ },
+ "R212": {
+  "src": "covers/R212.webp",
+  "w": 480,
+  "h": 695,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Maré de Azar (vol. 8)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-8-mare-de-azar"
+ },
+ "R213": {
+  "src": "covers/R213.webp",
+  "w": 480,
+  "h": 710,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Vai ou Racha (vol. 11)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-11-vai-ou-racha"
+ },
+ "R214": {
+  "src": "covers/R214.webp",
+  "w": 226,
+  "h": 349,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "Percy Jackson e o Ladrão de Raios",
+  "pagina": "https://intrinseca.com.br/livro/o-ladrao-de-raios-2/"
+ },
+ "R215": {
+  "src": "covers/R215.webp",
+  "w": 480,
+  "h": 722,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "Planeta Corpo",
+  "pagina": "https://www.companhiadasletras.com.br/9788574060798-planeta-corpo/p"
+ },
+ "R216": {
+  "src": "covers/R216.webp",
+  "w": 200,
+  "h": 198,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Record",
+  "titulo": "O Menino no Espelho",
+  "pagina": "https://www.record.com.br/products/o-menino-no-espelho"
+ },
+ "R217": {
+  "src": "https://covers.openlibrary.org/b/id/10693208-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Theodore Boone: the Abduction",
+  "pagina": "https://openlibrary.org/books/OL32026818M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/10693208-L.jpg"
+ },
+ "R218": {
+  "src": "covers/R218.webp",
+  "w": 201,
+  "h": 250,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Publifolha via Wayback",
+  "titulo": "Cerveja Feita em Casa",
+  "pagina": "https://web.archive.org/web/20190108155612/http://publifolha.folha.uol.com.br/catalogo/livros/137003/"
+ },
+ "R219": {
+  "src": "covers/R219.webp",
+  "w": 233,
+  "h": 361,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Senac São Paulo",
+  "titulo": "Cozinha de Estar: Receitas Práticas para Receber",
+  "pagina": "https://www.sp.senac.br/web/editora-senac/livro/cozinha-de-estar-receitas-praticas-para-receber-1-edicao"
+ },
+ "R220": {
+  "src": "covers/R220.webp",
+  "w": 296,
+  "h": 397,
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Scipione (aticascipione.com.br, Wayback)",
+  "titulo": "História para o Ensino Médio: História Geral e do Brasil (vol. único)",
+  "pagina": "https://web.archive.org/web/20160413063905/http://aticascipione.com.br/produto/historia-geral-e-do-brasil-volume-unico-841"
+ },
+ "R221": {
+  "src": "covers/R221.webp",
+  "w": 480,
+  "h": 644,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "HarperCollins Brasil (HarperKids)",
+  "titulo": "A Caçada",
+  "pagina": "https://harpercollins.com.br/products/a-cacada-guilherme-karsten"
+ },
+ "R225": {
+  "src": "covers/R225.webp",
+  "w": 357,
+  "h": 431,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Moderna Literatura",
+  "titulo": "O Mistério de Feiurinha",
+  "pagina": "https://www.moderna.com.br/literatura/livro/o-fantastico-misterio-de-feiurinha"
+ },
+ "R226": {
+  "src": "covers/R226.webp",
+  "w": 480,
+  "h": 534,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Trioleca Casa Editorial",
+  "titulo": "Proibido aos Elefantes",
+  "pagina": "https://trioleca.com.br/livro/proibido-aos-elefantes/"
+ },
+ "R227": {
+  "src": "https://covers.openlibrary.org/b/id/6534537-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Administração: Novo Cenário Competitivo",
+  "pagina": "https://openlibrary.org/books/OL24213283M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/6534537-L.jpg"
+ },
+ "R228": {
+  "src": "covers/R228.webp",
+  "w": 269,
+  "h": 385,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Depois daquela viagem",
+  "pagina": "https://web.archive.org/web/20160413072754/http://aticascipione.com.br/produto/depois-daquela-viagem-238"
+ },
+ "R229": {
+  "src": "covers/R229.webp",
+  "w": 480,
+  "h": 582,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Blu Editora",
+  "titulo": "Mundo Pop It! Unicórnios",
+  "pagina": "https://blueditora.com.br/home/produto/mundo-pop-it-unicornios/"
+ },
+ "R230": {
+  "src": "covers/R230.webp",
+  "w": 480,
+  "h": 480,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Brinque-Book)",
+  "titulo": "Gildo",
+  "pagina": "https://www.companhiadasletras.com.br/9788574123202-gildo/p"
+ },
+ "R231": {
+  "src": "covers/R231.webp",
+  "w": 200,
+  "h": 309,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Editorial Record",
+  "titulo": "Invasão do Mundo da Superfície",
+  "pagina": "https://www.record.com.br/products/invasao-do-mundo-da-superficie-vol-1-uma-aventura-nao-oficial-de-minecraft"
+ },
+ "R236": {
+  "src": "covers/R236.webp",
+  "w": 480,
+  "h": 678,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "WMF Martins Fontes",
+  "titulo": "Eu sou o mais forte",
+  "pagina": "https://www.wmfmartinsfontes.com.br/produto/eu-sou-o-mais-forte-1421"
+ },
+ "R238": {
+  "src": "covers/R238.webp",
+  "w": 290,
+  "h": 397,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Scipione (aticascipione.com.br, Wayback)",
+  "titulo": "Capulana - Um pano estampado de histórias",
+  "pagina": "https://web.archive.org/web/20160413035933/http://www.aticascipione.com.br/produto/capulana-um-pano-estampado-de-historias-1808;jsessionid=0yF2YgGYY5ZcZYodlMcExDWFwhxaj4-uJB_GSU3A8MXD1bt3Kh8I!-736850317!NONE"
+ },
+ "R239": {
+  "src": "covers/R239.webp",
+  "w": 480,
+  "h": 480,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "SM Educação (Edições SM)",
+  "titulo": "O monstro que adorava ler",
+  "pagina": "https://www.smeducacao.com.br/livros/o-monstro-que-adorava-ler-2a-edicao/"
+ },
+ "R240": {
+  "src": "covers/R240.webp",
+  "w": 480,
+  "h": 382,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Mil Caramiolas",
+  "titulo": "Sai da Frente, Sr. Montanha!",
+  "pagina": "https://milcaramiolas.com.br/produto/sai-da-frente-sr-montanha/"
+ },
+ "R241": {
+  "src": "covers/R241.webp",
+  "w": 480,
+  "h": 649,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "HarperCollins Brasil",
+  "titulo": "O tigre que veio para o chá da tarde",
+  "pagina": "https://harpercollins.com.br/search/suggest.json?q=tigre+ch%C3%A1+da+tarde&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R250": {
+  "src": "covers/R250.webp",
+  "w": 204,
+  "h": 278,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "Biologia - Ensino Médio (vol. único)",
+  "pagina": "https://web.archive.org/web/20160714213715/http://www.aticascipione.com.br/vitrine/biologia-volume-unico/N-1iumqt8"
+ },
+ "R256": {
+  "src": "covers/R256.webp",
+  "w": 170,
+  "h": 239,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Saraiva (Wayback)",
+  "titulo": "Atlas Geográfico Saraiva",
+  "pagina": "https://web.archive.org/web/20200919051248/https://educacaobasica.editorasaraiva.com.br/obras-e-solucoes/obra/atlas-geogra%EF%AC%81co-saraiva/"
+ },
+ "R257": {
+  "src": "https://covers.openlibrary.org/b/id/349003-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Face 2 Face - Pre-intermediate (B1) - Student's Book",
+  "pagina": "https://openlibrary.org/works/OL15007139W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/349003-L.jpg"
+ },
+ "R258": {
+  "src": "https://covers.openlibrary.org/b/id/349587-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Face 2 Face - Pre-intermediate (B1) - Workbook",
+  "pagina": "https://openlibrary.org/works/OL15007143W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/349587-L.jpg"
+ },
+ "R259": {
+  "src": "https://covers.openlibrary.org/b/id/14320268-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "World English 3",
+  "pagina": "https://openlibrary.org/books/OL28551255M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/14320268-L.jpg"
+ },
+ "R265": {
+  "src": "covers/R265.webp",
+  "w": 356,
+  "h": 520,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ciranda Cultural",
+  "titulo": "365 Atividades Incríveis",
+  "pagina": "https://www.cirandacultural.com.br/produto/livro-365-atividades-365-atividades-incriveis-71536"
+ },
+ "R266": {
+  "src": "covers/R266.webp",
+  "w": 480,
+  "h": 797,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Todavia (Wayback Machine)",
+  "titulo": "Knulp: Três histórias da vida de um andarilho",
+  "pagina": "https://web.archive.org/web/20250115191837/https://todavialivros.com.br/livros/knulp"
+ },
+ "R267": {
+  "src": "covers/R267.webp",
+  "w": 172,
+  "h": 280,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Martin Claret",
+  "titulo": "A Cidade e as Serras",
+  "pagina": "https://www.martinclaret.com.br/produtos/a-cidade-e-as-serras/"
+ },
+ "R268": {
+  "src": "covers/R268.webp",
+  "w": 480,
+  "h": 694,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Moderna Literatura",
+  "titulo": "Antologia do conto brasileiro: do Romantismo ao Modernismo",
+  "pagina": "https://www.moderna.com.br/literatura/livro/antologia-do-conto-brasileiro"
+ },
+ "R270": {
+  "src": "covers/R270.webp",
+  "w": 146,
+  "h": 199,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 1: Eles cresceram!",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R271": {
+  "src": "covers/R271.webp",
+  "w": 147,
+  "h": 198,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 2: A aventura continua!",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R272": {
+  "src": "covers/R272.webp",
+  "w": 147,
+  "h": 201,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 3: Novos desafios!",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R273": {
+  "src": "covers/R273.webp",
+  "w": 147,
+  "h": 199,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 4: Fortes emoções...",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R274": {
+  "src": "covers/R274.webp",
+  "w": 143,
+  "h": 191,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 5: As aventuras do dia-a-dia",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R275": {
+  "src": "covers/R275.webp",
+  "w": 147,
+  "h": 198,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 8: O Brilho de um Pulsar - parte final",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R276": {
+  "src": "covers/R276.webp",
+  "w": 147,
+  "h": 197,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 9: O Príncipe Perfeito",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R277": {
+  "src": "covers/R277.webp",
+  "w": 147,
+  "h": 199,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 10: Conta comigo!",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R278": {
+  "src": "covers/R278.webp",
+  "w": 147,
+  "h": 197,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 11: Ser ou não Ser?",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R279": {
+  "src": "covers/R279.webp",
+  "w": 147,
+  "h": 197,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 12: Ser ou não Ser? - parte final",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R280": {
+  "src": "covers/R280.webp",
+  "w": 147,
+  "h": 197,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 13: O Dono do Mundo!",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R281": {
+  "src": "covers/R281.webp",
+  "w": 147,
+  "h": 188,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 14: O Dono do Mundo! - parte final",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R282": {
+  "src": "covers/R282.webp",
+  "w": 147,
+  "h": 198,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 15: Monstros do ID - parte 1",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R283": {
+  "src": "covers/R283.webp",
+  "w": 147,
+  "h": 197,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Revista Turma da Mônica Jovem (site oficial Panini/MSP monicajovem.com.br, via W",
+  "titulo": "Turma da Mônica Jovem N° 16: Monstros do ID - parte 2",
+  "pagina": "https://web.archive.org/web/20100908010320/http://www.monicajovem.com.br:80/monica-cebola/fixos/edicoes-anteriores.asp"
+ },
+ "R284": {
+  "src": "covers/R284.webp",
+  "w": 480,
+  "h": 672,
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Melhoramentos (Wayback)",
+  "titulo": "Michaelis tour: francês para viagem: guia de conversação",
+  "pagina": "https://web.archive.org/web/20130612031448/http://editoramelhoramentos.com.br:80/v2/category/titulos/obras-de-referencia/serie-michaelis-tour/"
+ },
+ "R285": {
+  "src": "https://covers.openlibrary.org/b/id/8069606-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Michaelis tour: inglês para viagem: guia de conversação",
+  "pagina": "https://openlibrary.org/books/OL26378809M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/8069606-L.jpg"
+ },
+ "R286": {
+  "src": "covers/R286.webp",
+  "w": 480,
+  "h": 679,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, é melhor fingir que isso nunca aconteceu (vol. 1)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=melhor+fingir+que+isso+nunca+aconteceu&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R287": {
+  "src": "covers/R287.webp",
+  "w": 480,
+  "h": 690,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, tem um fantasma na minha calça! (vol. 2)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=fantasma+na+minha+cal%C3%A7a&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R288": {
+  "src": "covers/R288.webp",
+  "w": 480,
+  "h": 672,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, eu sou a princesa ou o sapo? (vol. 3)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=princesa+ou+o+sapo&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R289": {
+  "src": "covers/R289.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, nunca faça nada, nunca (vol. 4)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=nunca+fa%C3%A7a+nada+nunca&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R290": {
+  "src": "covers/R290.webp",
+  "w": 480,
+  "h": 672,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, os adultos podem virar gente? (vol. 5)",
+  "pagina": "https://editorafundamento.com.br/products/querido-diario-otario-os-adultos-podem-virar-gente-2a-edicao.js"
+ },
+ "R291": {
+  "src": "covers/R291.webp",
+  "w": 480,
+  "h": 672,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, o problema deste lugar é que é daqui que eu vim (vol. 6)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=problema+deste+lugar&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R292": {
+  "src": "covers/R292.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, nunca subestime sua idiotice (vol. 7)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=nunca+subestime&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R293": {
+  "src": "covers/R293.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, não é minha culpa se eu sei de tudo (vol. 8)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=n%C3%A3o+%C3%A9+minha+culpa+se+eu+sei+de+tudo&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R294": {
+  "src": "covers/R294.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, é para isso que não servem os amigos (vol. 9)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=n%C3%A3o+servem+os+amigos&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R295": {
+  "src": "covers/R295.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, as piores coisas da vida também são de graça (vol.10)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=piores+coisas+da+vida+tamb%C3%A9m+s%C3%A3o+de+gra%C3%A7a&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R296": {
+  "src": "covers/R296.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, eu! (igualzinha a você, só que melhor)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=eu+igualzinha+a+voc%C3%AA&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R297": {
+  "src": "covers/R297.webp",
+  "w": 480,
+  "h": 672,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, pois é, acho que eu tenho superpoderes",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=acho+que+eu+tenho+superpoderes&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R298": {
+  "src": "covers/R298.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, ninguém é perfeito. Mas eu estou quase lá. (Ano 2)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=ningu%C3%A9m+%C3%A9+perfeito&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R299": {
+  "src": "covers/R299.webp",
+  "w": 480,
+  "h": 672,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, os superlegais são superchatos (Ano 2)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=superlegais+s%C3%A3o+superchatos&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R300": {
+  "src": "covers/R300.webp",
+  "w": 480,
+  "h": 680,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Fundamento",
+  "titulo": "Querido Diário Otário, escola. Será que já não chega? (Ano 2)",
+  "pagina": "https://editorafundamento.com.br/search/suggest.json?q=escola+ser%C3%A1+que+j%C3%A1+n%C3%A3o+chega&resources%5Btype%5D=product&resources%5Blimit%5D=4"
+ },
+ "R301": {
+  "src": "covers/R301.webp",
+  "w": 480,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Caindo na Estrada (vol. 9)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-9-caindo-na-estrada"
+ },
+ "R302": {
+  "src": "covers/R302.webp",
+  "w": 480,
+  "h": 711,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Bons Tempos (vol. 10)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-10-bons-tempos"
+ },
+ "R303": {
+  "src": "covers/R303.webp",
+  "w": 480,
+  "h": 710,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "VR Editora",
+  "titulo": "Diário de um Banana: Apertem os Cintos (vol. 12)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-12-apertem-os-cintos"
+ },
+ "R304": {
+  "src": "covers/R304.webp",
+  "w": 200,
+  "h": 296,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Editorial Record (Verus)",
+  "titulo": "Diário de uma garota nada popular: Histórias de uma vida nem um pouco fabulosa",
+  "pagina": "https://www.record.com.br/products/diario-de-uma-garota-nada-popular"
+ },
+ "R305": {
+  "src": "covers/R305.webp",
+  "w": 200,
+  "h": 302,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Grupo Editorial Record (Verus)",
+  "titulo": "Diário de uma garota nada popular: Histórias de uma baladeira nem um pouco glamourosa",
+  "pagina": "https://www.record.com.br/products/diario-de-uma-garota-nada-popular-2"
+ },
+ "R306": {
+  "src": "covers/R306.webp",
+  "w": 480,
+  "h": 749,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "O que aconteceu com Annie",
+  "pagina": "https://intrinseca.com.br/livro/o-que-aconteceu-com-annie/"
+ },
+ "R307": {
+  "src": "covers/R307.webp",
+  "w": 480,
+  "h": 717,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras (Seguinte)",
+  "titulo": "Lua de Vinil",
+  "pagina": "https://www.companhiadasletras.com.br/9788555340093-lua-de-vinil-4055/p"
+ },
+ "R308": {
+  "src": "covers/R308.webp",
+  "w": 433,
+  "h": 650,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Seguinte (Companhia das Letras) via Wayback",
+  "titulo": "Quem poderia ser a uma hora dessas?",
+  "pagina": "https://web.archive.org/web/20150625031314/http://www.editoraseguinte.com.br/titulo/index.php?codigo=12987"
+ },
+ "R309": {
+  "src": "covers/R309.webp",
+  "w": 211,
+  "h": 304,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "Claros Sinais de Loucura",
+  "pagina": "https://intrinseca.com.br/livro/claros-sinais-de-loucura/"
+ },
+ "R310": {
+  "src": "covers/R310.webp",
+  "w": 200,
+  "h": 283,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Record (Galera Record)",
+  "titulo": "Zumbis x Unicórnios",
+  "pagina": "https://www.record.com.br/products/zumbis-x-unicornios"
+ },
+ "R311": {
+  "src": "covers/R311.webp",
+  "w": 243,
+  "h": 349,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "Cidade dos Etéreos (vol. 2)",
+  "pagina": "https://intrinseca.com.br/livro/cidade-dos-etereos/"
+ },
+ "R320": {
+  "src": "covers/R320.webp",
+  "w": 480,
+  "h": 718,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "A Culpa é das Estrelas",
+  "pagina": "https://intrinseca.com.br/livro/a-culpa-e-das-estrelas/"
+ },
+ "R321": {
+  "src": "covers/R321.webp",
+  "w": 480,
+  "h": 688,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "Cidades de Papel",
+  "pagina": "https://intrinseca.com.br/livro/cidades-de-papel/"
+ },
+ "R322": {
+  "src": "covers/R322.webp",
+  "w": 184,
+  "h": 265,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Intrínseca",
+  "titulo": "O Trono de Fogo",
+  "pagina": "https://intrinseca.com.br/livro/o-trono-de-fogo/"
+ },
+ "R323": {
+  "src": "https://covers.openlibrary.org/b/id/2936552-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Os Mortos-Vivos - Volume 2: Caminhos Trilhados",
+  "pagina": "https://openlibrary.org/works/OL8548331W",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/2936552-L.jpg"
+ },
+ "R324": {
+  "src": "covers/R324.webp",
+  "w": 480,
+  "h": 690,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Companhia das Letras",
+  "titulo": "Americanah",
+  "pagina": "https://www.companhiadasletras.com.br/livro/9788535924732/americanah"
+ },
+ "R326": {
+  "src": "covers/R326.webp",
+  "w": 480,
+  "h": 705,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Segurando Vela (vol. 7)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-7-segurando-vela"
+ },
+ "R327": {
+  "src": "covers/R327.webp",
+  "w": 480,
+  "h": 708,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Casa dos Horrores (vol. 6)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-6-casa-dos-horrores"
+ },
+ "R328": {
+  "src": "covers/R328.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: a Verdade Nua e Crua (vol. 5)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-5-a-verdade-nua-e-crua"
+ },
+ "R329": {
+  "src": "covers/R329.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana (vol. 1)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-1"
+ },
+ "R330": {
+  "src": "covers/R330.webp",
+  "w": 480,
+  "h": 708,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Rodrick é o Cara (vol. 2)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-2-rodrick-e-o-cara"
+ },
+ "R331": {
+  "src": "covers/R331.webp",
+  "w": 480,
+  "h": 708,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: a Gota D'água (vol. 3)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-3-a-gota-dagua"
+ },
+ "R332": {
+  "src": "covers/R332.webp",
+  "w": 480,
+  "h": 707,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Dias de Cão (vol. 4)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-4-dias-de-cao"
+ },
+ "R333": {
+  "src": "covers/R333.webp",
+  "w": 480,
+  "h": 695,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Maré de Azar (vol. 8)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-8-mare-de-azar"
+ },
+ "R334": {
+  "src": "covers/R334.webp",
+  "w": 480,
+  "h": 710,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Vai ou Racha (vol. 11)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-11-vai-ou-racha"
+ },
+ "R335": {
+  "src": "covers/R335.webp",
+  "w": 480,
+  "h": 710,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Batalha Neval (vol. 13)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-13-batalha-neval"
+ },
+ "R336": {
+  "src": "covers/R336.webp",
+  "w": 480,
+  "h": 710,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "VR Editora",
+  "titulo": "Diário de um Banana: Quebra Tudo (vol. 14)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-14-quebra-tudo"
+ },
+ "R337": {
+  "src": "covers/R337.webp",
+  "w": 480,
+  "h": 711,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Vai Fundo (vol. 15)",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-v-15-vai-fundo"
+ },
+ "R339": {
+  "src": "https://covers.openlibrary.org/b/id/14822565-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Memórias Póstumas de Brás Cubas",
+  "pagina": "https://openlibrary.org/books/OL28418913M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/14822565-L.jpg"
+ },
+ "R340": {
+  "src": "covers/R340.webp",
+  "w": 480,
+  "h": 738,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Fundação Casa de Jorge Amado (Wayback)",
+  "titulo": "Capitães da Areia",
+  "pagina": "https://web.archive.org/web/20231204163554/https://www.jorgeamado.org.br/livros/capitaes-da-areia/"
+ },
+ "R341": {
+  "src": "covers/R341.webp",
+  "w": 181,
+  "h": 278,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ática (aticascipione.com.br, Wayback)",
+  "titulo": "O Cortiço",
+  "pagina": "https://web.archive.org/web/20180818131957/http://www.aticascipione.com.br:80/vitrine/literatura/bom-livro/N-tz6l7mZ126pvv"
+ },
+ "R342": {
+  "src": "https://covers.openlibrary.org/b/id/12372783-M.jpg",
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "Laços",
+  "pagina": "https://openlibrary.org/books/OL35669264M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12372783-L.jpg"
+ },
+ "R343": {
+  "src": "covers/R343.webp",
+  "w": 436,
+  "h": 578,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Salamandra (Wayback)",
+  "titulo": "Chiclete: o Incrível Garoto que Encolhe",
+  "pagina": "https://web.archive.org/web/20190205044252/http://www.salamandra.com.br/catalogo-2/catalogo-arquivo-de-release-323.htm"
+ },
+ "R344": {
+  "src": "https://covers.openlibrary.org/b/id/11893409-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "The Fall of the House of Usher and Other Stories",
+  "pagina": "https://openlibrary.org/books/OL27264660M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/11893409-L.jpg"
+ },
+ "R345": {
+  "src": "covers/R345.webp",
+  "w": 480,
+  "h": 699,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Bambual Editora",
+  "titulo": "Amor Radical: o amor como prática de transformação pessoal, econômica, social e ambiental",
+  "pagina": "https://bambualeditora.com.br/p/amor-radical/"
+ },
+ "R346": {
+  "src": "covers/R346.webp",
+  "w": 479,
+  "h": 720,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Diário de um Banana: Faça Você Mesmo",
+  "pagina": "https://www.vreditora.com.br/diario-de-um-banana/diario-de-um-banana-faca-voce-mesmo"
+ },
+ "R347": {
+  "src": "covers/R347.webp",
+  "w": 411,
+  "h": 434,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Editora Peirópolis",
+  "titulo": "Bichos Poéticos (box com 4 livros)",
+  "pagina": "https://www.editorapeiropolis.com.br/produto/bichos-poeticos"
+ },
+ "R348": {
+  "src": "https://covers.openlibrary.org/b/id/12998678-M.jpg",
+  "tipo": "representativa",
+  "uso": "permitido",
+  "fonte": "Open Library",
+  "titulo": "That's not my koala...",
+  "pagina": "https://openlibrary.org/books/OL28723642M",
+  "remota": true,
+  "srcGrande": "https://covers.openlibrary.org/b/id/12998678-L.jpg"
+ },
+ "R349": {
+  "src": "covers/R349.webp",
+  "w": 240,
+  "h": 240,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Usborne via Wayback",
+  "titulo": "That's not my kangaroo...",
+  "pagina": "https://web.archive.org/web/20250918030902/https://usborne.com/gb/that-s-not-my-kangaroo-9781474967891"
+ },
+ "R350": {
+  "src": "covers/R350.webp",
+  "w": 480,
+  "h": 479,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "V&R Editoras",
+  "titulo": "Achou! Amor",
+  "pagina": "https://www.vreditora.com.br/infantojuvenil/achou-amor"
+ },
+ "R351": {
+  "src": "covers/R351.webp",
+  "w": 443,
+  "h": 519,
+  "tipo": "edicao",
+  "uso": "permitido",
+  "fonte": "Ciranda Cultural",
+  "titulo": "Diversão com os Animais na Selva",
+  "pagina": "https://www.cirandacultural.com.br/produto/livro-toque-e-sinta-diversao-com-os-animais-da-selva-74626"
+ }
+}
