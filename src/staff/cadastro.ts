@@ -152,6 +152,39 @@ export function nextCopy(copies: StaffRecord[]): string {
   return `ex.${Math.max(1, ...nums) + 1}`;
 }
 
+// ------------------------------------------------------------------ Cutter-Sanborn (tabelacutter.com)
+
+export interface CutterResult {
+  codigo: string;
+  /** things to check, in the service's words (e.g. a name not written "Sobrenome, Nome") */
+  avisos: string[];
+}
+
+/**
+ * Author notation from the 3-figure Cutter-Sanborn table, by the free tabelacutter.com API (Even3;
+ * no key, open to browsers, 60 lookups a minute). The same table the catalogue was made with.
+ * Sends the author and the title; with no author, the title is the entry.
+ */
+export async function cutterFor(autor: string, titulo: string, timeoutMs = 8000): Promise<CutterResult> {
+  const a = clean(autor);
+  const t = clean(titulo);
+  const params = new URLSearchParams(a ? { entrada: a, complemento: t } : { entrada: t });
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  let res: Response;
+  try {
+    res = await fetch(`https://www.tabelacutter.com/api/v1/cutter?${params}`, { signal: ctrl.signal });
+  } catch {
+    throw new Error("Não foi possível consultar a tabela Cutter agora (sem internet?).");
+  } finally {
+    clearTimeout(timer);
+  }
+  const d = (await res.json().catch(() => ({}))) as { codigo?: string; avisos?: string[]; erro?: string };
+  if (res.status === 429) throw new Error("Muitas consultas seguidas à tabela Cutter. Espere um minuto e tente de novo.");
+  if (!res.ok || !d.codigo) throw new Error(d.erro ? `A tabela Cutter não aceitou: ${d.erro}` : "A tabela Cutter não respondeu.");
+  return { codigo: d.codigo, avisos: d.avisos ?? [] };
+}
+
 // ------------------------------------------------------------------ ISBN
 
 /** Digits of a valid ISBN-10 or ISBN-13 (checksum included), else null. */

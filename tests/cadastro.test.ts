@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import {
-  cleanIsbn, commonClasses, cutterTableLink, entryName, invertName, knownCutter, nextCopy, normalizeCdd, notationFrom, sameAuthor, sameTitle, subjectFor, titleLetter,
+  cleanIsbn, commonClasses, cutterFor, cutterTableLink, entryName, invertName, knownCutter, nextCopy, normalizeCdd, notationFrom, sameAuthor, sameTitle, subjectFor, titleLetter,
 } from "../src/staff/cadastro";
 import { FIELDS, type LoadedWorkbook, type StaffRecord, type Values } from "../src/staff/model";
 
@@ -99,5 +99,31 @@ describe("ISBN", () => {
     expect(cleanIsbn("9788535914848")).toBeNull();
     expect(cleanIsbn("0-306-40615-2")).toBe("0306406152");
     expect(cleanIsbn("123")).toBeNull();
+  });
+});
+
+describe("Cutter-Sanborn lookup (tabelacutter.com API)", () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const answer = (status: number, body: unknown) => vi.fn(async () => new Response(JSON.stringify(body), { status }));
+  it("sends author and title; the title alone when there is no author", async () => {
+    const f = answer(200, { codigo: "Y78c", avisos: [] });
+    vi.stubGlobal("fetch", f);
+    expect(await cutterFor("Young, William P.", "A Cabana")).toEqual({ codigo: "Y78c", avisos: [] });
+    const url = new URL(String((f.mock.calls[0] as unknown[])[0]));
+    expect(url.origin + url.pathname).toBe("https://www.tabelacutter.com/api/v1/cutter");
+    expect(url.searchParams.get("entrada")).toBe("Young, William P.");
+    expect(url.searchParams.get("complemento")).toBe("A Cabana");
+    await cutterFor("", "Minecraft: Guia de Construção");
+    const url2 = new URL(String((f.mock.calls[1] as unknown[])[0]));
+    expect(url2.searchParams.get("entrada")).toBe("Minecraft: Guia de Construção");
+    expect(url2.searchParams.has("complemento")).toBe(false);
+  });
+  it("explains refusals and limits", async () => {
+    vi.stubGlobal("fetch", answer(400, { erro: "entrada ausente" }));
+    await expect(cutterFor("", "x")).rejects.toThrow("entrada ausente");
+    vi.stubGlobal("fetch", answer(429, {}));
+    await expect(cutterFor("A", "b")).rejects.toThrow("Espere um minuto");
+    vi.stubGlobal("fetch", vi.fn(async () => { throw new TypeError("offline"); }));
+    await expect(cutterFor("A", "b")).rejects.toThrow("sem internet");
   });
 });

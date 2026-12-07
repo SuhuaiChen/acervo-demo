@@ -7,7 +7,7 @@ import { normalize, tokenize } from "../lib/search";
 import { SITE } from "../lib/site";
 import { CoverPhoto, RemoveBook, errorText, type SheetOps } from "./Acoes";
 import {
-  cleanIsbn, commonClasses, cutterTableLink, entryName, knownCutter, lookupIsbn, nextCopy, normalizeCdd, notationFrom,
+  cleanIsbn, commonClasses, cutterFor, cutterTableLink, entryName, knownCutter, lookupIsbn, nextCopy, normalizeCdd, notationFrom,
   sameAuthor, sameTitle, subjectFor, titleLetter,
 } from "./cadastro";
 import {
@@ -296,61 +296,112 @@ function MoreFields({ raw, set, setorOk, recipiente }: { raw: Record<FieldKey, s
   );
 }
 
-/** Notation help: the author's number reused from the catalogue, or the table to look it up in. */
-function NotationField({ records, autor, titulo, value, onChange }: { records: StaffRecord[]; autor: string; titulo: string; value: string; onChange: (v: string) => void }) {
-  const known = knownCutter(records, autor);
-  const entry = entryName(autor);
-  const link = cutterTableLink(autor);
+/**
+ * Author notation, filled automatically from the Cutter-Sanborn table (tabelacutter.com) whenever
+ * the author or the title changes, unless the person typed a notation of their own. Without
+ * internet: the author's number already used in the catalogue, or the table to look it up by hand.
+ */
+function NotationField({ records, autor, titulo, value, onChange, enabled, initial }: {
+  records: StaffRecord[]; autor: string; titulo: string; value: string; onChange: (v: string) => void;
+  /** look it up (a new book; or an existing one whose author or title was changed) */
+  enabled: boolean;
+  /** the value it may replace without asking (the sheet's, for an existing book) */
+  initial: string;
+}) {
+  const [res, setRes] = useState<{ busy: boolean; codigo?: string; avisos?: string[]; erro?: string }>({ busy: false });
+  const lastAuto = useRef(initial);
+  const valueRef = useRef(value);
+  valueRef.current = value;
   const [num, setNum] = useState("");
   const numId = useId();
-  const suggestion = known ? notationFrom(known.prefixo, titulo) : "";
+  const a = clean(autor);
+  const t = clean(titulo);
+
+  useEffect(() => {
+    if (!enabled || !t) return;
+    let off = false;
+    setRes({ busy: true });
+    const timer = setTimeout(() => {
+      cutterFor(a, t)
+        .then((r) => {
+          if (off) return;
+          setRes({ busy: false, codigo: r.codigo, avisos: r.avisos });
+          // replace only what was not typed by hand
+          if (clean(valueRef.current) === clean(lastAuto.current) || !clean(valueRef.current)) {
+            lastAuto.current = r.codigo;
+            onChange(r.codigo);
+          }
+        })
+        .catch((e) => !off && setRes({ busy: false, erro: errorText(e) }));
+    }, 500);
+    return () => {
+      off = true;
+      clearTimeout(timer);
+    };
+  }, [enabled, a, t]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const known = res.erro ? knownCutter(records, autor) : null;
+  const fallback = known ? notationFrom(known.prefixo, titulo) : "";
+  const entry = entryName(autor);
+  const link = cutterTableLink(autor);
+  const help = res.busy
+    ? "Calculando pela tabela Cutter-Sanborn…"
+    : res.codigo && clean(value) === res.codigo
+      ? "Calculada pela tabela Cutter-Sanborn (tabelacutter.com)."
+      : undefined;
+
   return (
     <div className="eq-notation">
-      <TextField
-        label="Notação do autor"
-        value={value}
-        onChange={onChange}
-        help={
-          known
-            ? value === suggestion
-              ? `Mesmo número dos outros livros de ${entry} (${known.prefixo}), mais a letra do título.`
-              : undefined
-            : !entry
-              ? "Livro sem autor: siga a regra da biblioteca para entrada pelo título."
-              : undefined
-        }
-      />
-      {known && value !== suggestion && (
-        <button type="button" className="st-btn st-btn--small" onClick={() => onChange(suggestion)}>
-          Usar {suggestion} (como os outros livros de {entry})
+      <TextField label="Notação do autor" value={value} onChange={onChange} help={help} />
+      {res.avisos?.map((x) => (
+        <p key={x} className="st-note">
+          {x}
+        </p>
+      ))}
+      {res.codigo && clean(value) !== res.codigo && !res.busy && (
+        <button type="button" className="st-btn st-btn--small" onClick={() => { lastAuto.current = res.codigo!; onChange(res.codigo!); }}>
+          Usar {res.codigo} (tabela Cutter-Sanborn)
         </button>
       )}
-      {!known && entry && link && (
+      {res.erro && (
         <div className="eq-cutter">
-          <p>
-            {entry} ainda não está no acervo. Procure “{entry}” na{" "}
-            <a href={link} target="_blank" rel="noopener noreferrer">
-              tabela Cutter, letra {link.slice(-1).toUpperCase()}
-            </a>{" "}
-            (abre em outra aba) e digite só o número:
-          </p>
-          <div className="eq-cutter__row">
-            <label htmlFor={numId} className="visually-hidden">
-              Número da tabela Cutter
-            </label>
-            <input
-              id={numId}
-              type="text"
-              inputMode="numeric"
-              value={num}
-              placeholder="Ex.: 78"
-              onChange={(e) => {
-                const d = e.target.value.replace(/\D/g, "").slice(0, 3);
-                setNum(d);
-                if (d) onChange(`${normalize(entry).replace(/[^a-z]/g, "")[0]?.toUpperCase() ?? ""}${d}${titleLetter(titulo)}`);
-              }}
-            />
-          </div>
+          <p>{res.erro}</p>
+          {fallback && fallback !== clean(value) ? (
+            <button type="button" className="st-btn st-btn--small" onClick={() => onChange(fallback)}>
+              Usar {fallback} (como os outros livros de {entry})
+            </button>
+          ) : (
+            !known &&
+            entry &&
+            link && (
+              <>
+                <p>
+                  Procure “{entry}” na{" "}
+                  <a href={link} target="_blank" rel="noopener noreferrer">
+                    tabela Cutter, letra {link.slice(-1).toUpperCase()}
+                  </a>{" "}
+                  (abre em outra aba) e digite só o número:
+                </p>
+                <div className="eq-cutter__row">
+                  <label htmlFor={numId} className="visually-hidden">
+                    Número da tabela Cutter
+                  </label>
+                  <input
+                    id={numId}
+                    type="text"
+                    inputMode="numeric"
+                    value={num}
+                    placeholder="Ex.: 78"
+                    onChange={(e) => {
+                      const d = e.target.value.replace(/\D/g, "").slice(0, 3);
+                      setNum(d);
+                      if (d) onChange(`${normalize(entry).replace(/[^a-z]/g, "")[0]?.toUpperCase() ?? ""}${d}${titleLetter(titulo)}`);
+                    }}
+                  />
+                </div>
+              </>
+            )
+          )}
         </div>
       )}
     </div>
@@ -493,7 +544,15 @@ function BookScreen({ rec, loaded, conn, ops, reload, onBack }: {
         <TextField label="Autor" value={raw.autor} help="Sobrenome, Nome. Ex.: Young, William P." onChange={(x) => set("autor", x)} />
         <TextField label="Editora" value={raw.editora} onChange={(x) => set("editora", x)} />
         <CddField value={raw.cdd} onChange={(x) => set("cdd", x)} help="Está na ficha catalográfica, no verso da folha de rosto." />
-        <NotationField records={loaded.records.filter((r) => r.row !== rec.row)} autor={v.autor ?? ""} titulo={v.titulo ?? ""} value={raw.notacao} onChange={(x) => set("notacao", x)} />
+        <NotationField
+          records={loaded.records.filter((r) => r.row !== rec.row)}
+          autor={v.autor ?? ""}
+          titulo={v.titulo ?? ""}
+          value={raw.notacao}
+          onChange={(x) => set("notacao", x)}
+          enabled={"autor" in (st.edits[rec.row] ?? {}) || "titulo" in (st.edits[rec.row] ?? {})}
+          initial={rec.original.notacao ?? ""}
+        />
         <LanguageChoice value={raw.idioma} onChange={(x) => set("idioma", x)} />
         <TextField label="Assunto" big value={raw.assunto} onChange={(x) => set("assunto", x)} />
         <MoreFields raw={raw} set={set} setorOk={loaded.setorOk !== false} recipiente={!!rec.original.recipiente} />
@@ -564,6 +623,8 @@ function NewBook({ loaded, conn, reload, onCancel, onSaved }: {
   const [isbn, setIsbn] = useState("");
   const [lookup, setLookup] = useState<{ busy: boolean; msg: ReactNode }>({ busy: false, msg: null });
   const [autoAssunto, setAutoAssunto] = useState(false);
+  // another copy of a book already there keeps that book's notation exactly (same place on the shelf)
+  const [copied, setCopied] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const { busy, error, save } = useSave(loaded, conn, reload);
   const isbnId = useId();
@@ -612,6 +673,7 @@ function NewBook({ loaded, conn, reload, onCancel, onSaved }: {
     s = setField(s, rec, "titulo", orig.original.titulo ?? "");
     s = setField(s, rec, "exemplar", nextCopy(copies));
     setSt(s);
+    setCopied(true);
     go(2);
   };
 
@@ -624,13 +686,11 @@ function NewBook({ loaded, conn, reload, onCancel, onSaved }: {
     setSt(s);
   };
 
-  // entering the last step: fill what the catalogue already knows (the author's notation, the class's subject)
+  // entering the last step: suggest the subject the catalogue uses for this class
   const [suggestedSubject, setSuggestedSubject] = useState("");
   useEffect(() => {
     if (step !== 2) return;
     let s = st;
-    const known = knownCutter(loaded.records, v.autor ?? "");
-    if (known && !clean(v.notacao)) s = setField(s, rec, "notacao", notationFrom(known.prefixo, v.titulo ?? ""));
     const subject = v.cdd ? subjectFor(loaded, v.cdd) : "";
     if (subject && !clean(v.assunto)) {
       s = setField(s, rec, "assunto", subject);
@@ -688,8 +748,8 @@ function NewBook({ loaded, conn, reload, onCancel, onSaved }: {
               {lookup.msg}
             </p>
           )}
-          <TextField label="Título" big value={raw.titulo} onChange={(x) => set("titulo", x)} />
-          <TextField label="Autor" value={raw.autor} help="Sobrenome, Nome. Ex.: Young, William P." onChange={(x) => set("autor", x)} />
+          <TextField label="Título" big value={raw.titulo} onChange={(x) => { set("titulo", x); setCopied(false); }} />
+          <TextField label="Autor" value={raw.autor} help="Sobrenome, Nome. Ex.: Young, William P." onChange={(x) => { set("autor", x); setCopied(false); }} />
           <TextField label="Editora" value={raw.editora} onChange={(x) => set("editora", x)} />
           {copies.length > 0 && (
             <div className="st-review">
@@ -774,7 +834,7 @@ function NewBook({ loaded, conn, reload, onCancel, onSaved }: {
             </button>
           </p>
           <CddField value={raw.cdd} onChange={(x) => set("cdd", x)} />
-          <NotationField records={loaded.records} autor={v.autor ?? ""} titulo={v.titulo ?? ""} value={raw.notacao} onChange={(x) => set("notacao", x)} />
+          <NotationField records={loaded.records} autor={v.autor ?? ""} titulo={v.titulo ?? ""} value={raw.notacao} onChange={(x) => set("notacao", x)} enabled={!copied} initial="" />
           <LanguageChoice value={raw.idioma} onChange={(x) => set("idioma", x)} />
           <TextField
             label="Assunto"

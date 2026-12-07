@@ -135,10 +135,15 @@ Como funciona o trabalho:
      como está ("B869.3", "813.54"): a ferramenta ajusta para até 3 decimais e mostra a cor. Sem
      ficha, ela sugere a CDD dos outros livros do mesmo autor e as classes que a biblioteca mais
      usa. Dá para seguir sem CDD: o livro fica em "Para conferir".
-  3. **Conferir e salvar:** a notação do autor vem pronta quando o autor já está no acervo (o mesmo
-     número Cutter, mais a letra do título). Se não está, a ferramenta abre a tabela Cutter na letra
-     certa (tabelacutter.com) e a pessoa digita só o número. O assunto vem sugerido pelos livros da
-     mesma classe. Antes de salvar, aparece a etiqueta como vai ficar (cor, CDD e notação).
+  3. **Conferir e salvar:** a notação do autor vem pronta, calculada pela tabela Cutter-Sanborn de
+     três algarismos (a mesma usada no catálogo), pela API gratuita do tabelacutter.com, que recebe
+     o autor e o título. Se o nome não estiver como "Sobrenome, Nome", aparece um aviso. Outro
+     exemplar mantém a notação do livro que já está no acervo. Sem internet, a ferramenta usa o
+     número dos outros livros do mesmo autor ou abre a tabela na letra certa para a pessoa digitar
+     o número. O assunto vem sugerido pelos livros da mesma classe. Antes de salvar, aparece a
+     etiqueta como vai ficar (cor, CDD e notação).
+- Ao corrigir o autor ou o título de um livro, a notação é recalculada sozinha (a menos que a
+  pessoa tenha digitado outra).
 - **Duas pessoas no mesmo livro:** se outra pessoa mudou o mesmo campo enquanto você editava, nada
   é gravado por cima sem perguntar: a ferramenta mostra os dois valores com dois botões, **Gravar o
   meu** e **Ficar com o da planilha**. Se o livro foi retirado nesse meio-tempo, ela avisa.
