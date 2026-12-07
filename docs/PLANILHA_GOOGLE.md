@@ -119,10 +119,10 @@ ferramenta, faz o aparelho esquecer o acesso.
 
 Como funciona o trabalho:
 
-- A tela inicial tem só três coisas: **Cadastrar livro novo**, a busca e duas listas: **Para
-  conferir** (livros com nota de revisão ainda não conferidos, ou sem CDD) e **Todos**.
-- **Salvar** grava na hora, direto na planilha. Num livro "para conferir", o botão também marca
-  "Conferido?". Os livros novos entram no fim da aba Catálogo, com a mesma formatação, a lista de
+- A tela inicial tem só três coisas: **Cadastrar livro novo**, a busca e a lista dos livros do
+  acervo. Tocando num livro, dá para mudar qualquer dado dele, pôr ou trocar a foto da capa e
+  retirá-lo do acervo.
+- **Salvar** grava na hora, direto na planilha. Os livros novos entram no fim da aba Catálogo, com a mesma formatação, a lista de
   setores e a fórmula da etiqueta. A COR é calculada pela CDD, que é gravada como texto (028.5
   continua 028.5). É preciso internet para salvar; se sair da tela sem salvar, a ferramenta avisa.
 - **Cadastrar livro novo**, em três passos:
@@ -134,7 +134,7 @@ Como funciona o trabalho:
   2. **Classificação:** a CDD vem da ficha catalográfica, no verso da folha de rosto. Pode copiar
      como está ("B869.3", "813.54"): a ferramenta ajusta para até 3 decimais e mostra a cor. Sem
      ficha, ela sugere a CDD dos outros livros do mesmo autor e as classes que a biblioteca mais
-     usa. Dá para seguir sem CDD: o livro fica em "Para conferir".
+     usa. Dá para seguir sem CDD e completar depois.
   3. **Conferir e salvar:** a notação do autor vem pronta, calculada pela tabela Cutter-Sanborn de
      três algarismos (a mesma usada no catálogo), pela API gratuita do tabelacutter.com, que recebe
      o autor e o título. Se o nome não estiver como "Sobrenome, Nome", aparece um aviso. Outro

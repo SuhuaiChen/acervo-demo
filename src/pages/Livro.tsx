@@ -185,7 +185,7 @@ export function Livro({ id }: { id: string }) {
           </section>
 
           <ProvisionalNote>
-            {book.emRevisao && "Alguns dados deste registro ainda serão conferidos com o livro em mãos. "}
+            {SITE.preliminar && book.emRevisao && "Alguns dados deste registro ainda serão conferidos com o livro em mãos. "}
             {SITE.preliminar && "A catalogação desta doação é preliminar e ainda não foi validada pela bibliotecária. "}
             Este registro não indica se o livro está na estante ou disponível para empréstimo.
           </ProvisionalNote>

@@ -167,7 +167,7 @@ Hardening (from the pre-launch audit):
 - `biblioteca.json`: `preliminar` controls the "catalogação preliminar" notes, separately from
   `demonstracao`.
 
-Connected to the sheet (`src/staff/Equipe.tsx`): a list ("Para conferir" / "Todos" + search), a
+Connected to the sheet (`src/staff/Equipe.tsx`): the list of books with a search, a
 book screen whose one **Salvar** writes straight to the sheet (no drafts on the device), and a
 3-step "Cadastrar livro novo" (ISBN lookup via BrasilAPI, CDD from the ficha catalográfica tidied to
 3 decimals, author notation from the 3-figure Cutter-Sanborn table via the free tabelacutter.com

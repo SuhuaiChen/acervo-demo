@@ -61,6 +61,9 @@ export async function siteSheetUrl(): Promise<string | null> {
   return null;
 }
 
+/** A team key is kept on this device (from an access link, or typed with "Lembrar"). */
+export const hasStoredKey = () => !!(localStorage.getItem(CHAVE_KEY) || sessionStorage.getItem(CHAVE_KEY));
+
 /** "Sair": this device forgets the key, so the next person has to use the link again. */
 export function forgetKey() {
   localStorage.removeItem(CHAVE_KEY);

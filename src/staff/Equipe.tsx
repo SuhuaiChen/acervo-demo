@@ -2,7 +2,7 @@
 // Three things, nothing else: find a book and fix it, register a new book, take a cover photo.
 // Every "Salvar" goes straight to the sheet: no drafts kept on the phone, no separate send step.
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
-import { CLASS_BY_CODE, CDD_PATTERN, colorForCdd, type ColorCode } from "../lib/catalog";
+import { CLASS_BY_CODE, colorForCdd, type ColorCode } from "../lib/catalog";
 import { normalize, tokenize } from "../lib/search";
 import { SITE } from "../lib/site";
 import { CoverPhoto, RemoveBook, errorText, type SheetOps } from "./Acoes";
@@ -12,7 +12,7 @@ import {
 } from "./cadastro";
 import {
   type EditState, type FieldKey, type LoadedWorkbook, type StaffRecord,
-  LANGUAGE_CODES, SECTION_CODES, addRecord, allRecords, currentValues, emptyState, isChecked, setChecked, setField,
+  LANGUAGE_CODES, SECTION_CODES, addRecord, allRecords, currentValues, emptyState, setField,
 } from "./model";
 import {
   type SaveConflict, buildSaveRequest, fetchSheet, keepMyValue, keepSheetValue, labelFor, loadedFromSheet, saveToSheet, stateAfterSave,
@@ -21,12 +21,6 @@ import { siteLink, type Connection } from "./SheetSync";
 
 const clean = (v: string | null | undefined) => (v ?? "").replace(/\s+/g, " ").trim();
 
-/** What is still missing in a book, in the volunteers' words ("" when nothing is). */
-function missing(rec: StaffRecord): string {
-  if (rec.review && !isChecked(rec, emptyState())) return "conferir com o livro em mãos";
-  if (!CDD_PATTERN.test(clean(rec.original.cdd))) return "falta a CDD";
-  return "";
-}
 
 /** Values as typed (spaces kept while typing), for the inputs; currentValues gives them tidied. */
 const typed = (rec: StaffRecord, st: EditState) =>
@@ -121,18 +115,16 @@ export function EquipeApp({ loaded, conn, onReload, onExit, demo }: {
 // ------------------------------------------------------------------ list
 
 function BookList({ loaded, note, onOpen, onNew }: { loaded: LoadedWorkbook; note: ReactNode; onOpen: (row: number) => void; onNew: () => void }) {
-  const todo = useMemo(() => loaded.records.filter((r) => missing(r)), [loaded]);
-  const [tab, setTab] = useState<"conferir" | "todos">(() => (todo.length ? "conferir" : "todos"));
   const [q, setQ] = useState("");
   const searchId = useId();
   const list = useMemo(() => {
     const tokens = tokenize(q);
-    if (!tokens.length) return tab === "conferir" ? todo : loaded.records;
+    if (!tokens.length) return loaded.records;
     return loaded.records.filter((r) => {
       const hay = normalize([r.original.titulo, r.original.autor, r.original.cdd, r.original.editora].join(" "));
       return tokens.every((t) => hay.includes(t));
     });
-  }, [q, tab, todo, loaded]);
+  }, [q, loaded]);
 
   return (
     <>
@@ -148,39 +140,24 @@ function BookList({ loaded, note, onOpen, onNew }: { loaded: LoadedWorkbook; not
         <label htmlFor={searchId}>Buscar um livro do acervo</label>
         <input id={searchId} type="search" value={q} placeholder="Título, autor ou CDD" enterKeyHint="search" onChange={(e) => setQ(e.target.value)} />
       </div>
-      {!q.trim() && (
-        <div className="eq-tabs" role="group" aria-label="Quais livros mostrar">
-          <button type="button" aria-pressed={tab === "conferir"} onClick={() => setTab("conferir")}>
-            Para conferir ({todo.length})
-          </button>
-          <button type="button" aria-pressed={tab === "todos"} onClick={() => setTab("todos")}>
-            Todos ({loaded.records.length})
-          </button>
-        </div>
-      )}
+      <p className="eq-count" aria-live="polite">
+        {q.trim() ? `${list.length === 1 ? "1 livro encontrado" : `${list.length} livros encontrados`}` : `${list.length} livros no acervo`}
+      </p>
       {list.length === 0 ? (
-        <p className="st-muted eq-empty">
-          {q.trim() ? "Nenhum livro com essa busca. Confira a grafia ou busque pelo autor." : "Nada para conferir: todos os livros estão completos."}
-        </p>
+        <p className="st-muted eq-empty">Nenhum livro com essa busca. Confira a grafia ou busque pelo autor.</p>
       ) : (
-        <ul className="eq-list" aria-live="polite">
-          {list.map((r) => {
-            const why = missing(r);
-            return (
-              <li key={r.row}>
-                <button type="button" className="eq-item" onClick={() => onOpen(r.row)}>
-                  <Swatch code={colorForCdd(r.original.cdd)} />
-                  <span className="eq-item__text">
-                    <span className="eq-item__title">{r.original.titulo}</span>
-                    <span className="eq-item__sub">
-                      {r.original.autor ?? "Autor não informado"}
-                      {why && <span className="eq-item__why">, {why}</span>}
-                    </span>
-                  </span>
-                </button>
-              </li>
-            );
-          })}
+        <ul className="eq-list">
+          {list.map((r) => (
+            <li key={r.row}>
+              <button type="button" className="eq-item" onClick={() => onOpen(r.row)}>
+                <Swatch code={colorForCdd(r.original.cdd)} />
+                <span className="eq-item__text">
+                  <span className="eq-item__title">{r.original.titulo}</span>
+                  <span className="eq-item__sub">{r.original.autor ?? "Autor não informado"}</span>
+                </span>
+              </button>
+            </li>
+          ))}
         </ul>
       )}
     </>
@@ -493,7 +470,6 @@ function BookScreen({ rec, loaded, conn, ops, reload, onBack }: {
   const raw = typed(rec, st);
   const set = (k: FieldKey, val: string) => setSt((s) => setField(s, rec, k, val));
   const dirty = rec.row in st.edits;
-  const toCheck = !!rec.review && !isChecked(rec, emptyState());
   const titulo = clean(v.titulo) || rec.original.titulo || "";
   useLeaveWarning(dirty);
 
@@ -507,7 +483,7 @@ function BookScreen({ rec, loaded, conn, ops, reload, onBack }: {
     }
     onBack(<><strong>“{titulo}” salvo.</strong> O site mostra a mudança em até um minuto.</>);
   };
-  const submit = () => run(toCheck ? setChecked(st, rec, true) : st);
+  const submit = () => run(st);
 
   return (
     <article className="eq-screen" aria-labelledby="eq-title">
@@ -532,12 +508,6 @@ function BookScreen({ rec, loaded, conn, ops, reload, onBack }: {
       </h1>
       <p className="st-muted">Linha {rec.row} da planilha</p>
 
-      {toCheck && (
-        <section className="st-review" aria-label="O que conferir">
-          <h2>O que conferir com o livro em mãos</h2>
-          <p>{rec.review?.instructions ?? "Confira os dados com o livro em mãos."}</p>
-        </section>
-      )}
 
       <form className="st-form" onSubmit={(e) => { e.preventDefault(); submit(); }}>
         <TextField label="Título" big value={raw.titulo} onChange={(x) => set("titulo", x)} />
@@ -580,8 +550,8 @@ function BookScreen({ rec, loaded, conn, ops, reload, onBack }: {
                 {error} Nada foi perdido: toque de novo para salvar.
               </p>
             )}
-            <button type="submit" className="st-btn st-btn--primary st-btn--big" disabled={busy || (!dirty && !toCheck)}>
-              {busy ? "Salvando…" : toCheck ? (dirty ? "Salvar e marcar como conferido" : "Está certo: marcar como conferido") : "Salvar"}
+            <button type="submit" className="st-btn st-btn--primary st-btn--big" disabled={busy || !dirty}>
+              {busy ? "Salvando…" : "Salvar"}
             </button>
           </div>
         )}
@@ -805,7 +775,7 @@ function NewBook({ loaded, conn, reload, onCancel, onSaved }: {
                 </span>
               </button>
             ))}
-            <p className="st-muted">Não achou? Pode continuar sem CDD: o livro fica em “Para conferir” até alguém completar.</p>
+            <p className="st-muted">Não achou? Pode continuar sem CDD e completar depois: o livro fica sem cor de etiqueta até lá.</p>
           </div>
           <div className="eq-savebar eq-steps">
             <button type="button" className="st-btn" onClick={() => go(0)}>

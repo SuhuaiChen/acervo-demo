@@ -11,7 +11,7 @@ import { DEMO_URL, recomecarDemo } from "../demo/chave";
 import { CoverPhoto, RemoveBook, errorText, type SheetOps } from "./Acoes";
 import { EquipeApp } from "./Equipe";
 import { fetchSheet, keepSheetValue, loadedFromSheet, rebaseAdded } from "./planilha";
-import { ConnectForm, SheetPanel, forgetKey, readAccessLink, siteSheetUrl, storageName, type Connection } from "./SheetSync";
+import { ConnectForm, SheetPanel, forgetKey, hasStoredKey, readAccessLink, siteSheetUrl, storageName, type Connection } from "./SheetSync";
 import { SITE } from "../lib/site";
 
 const STORAGE_PREFIX = storageName("revisao:");
@@ -95,7 +95,7 @@ function OpenScreen({ onLoaded, onConnected }: { onLoaded: (l: LoadedWorkbook) =
           <span className="st-spinner keep-motion" aria-hidden="true" />
           Preparando…
         </p>
-      ) : siteUrl === null && SITE.demonstracao && !accessLink ? (
+      ) : siteUrl === null && SITE.demonstracao && !accessLink && !hasStoredKey() ? (
         <DemoStart onConnected={onConnected} />
       ) : (
         <ConnectForm onConnected={onConnected} siteUrl={siteUrl} />
